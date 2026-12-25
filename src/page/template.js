@@ -26,12 +26,18 @@ export function page({ words: w, rows, losing, quiet, example, css, js, data }) 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(w.title)}</title>
 <meta name="description" content="${esc(w.description)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(w.heading)}">
+<meta property="og:description" content="${esc(w.intro)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}docs/share.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="en" href="${SITE}">
 <link rel="alternate" hreflang="fa" href="${SITE}fa/">
 <link rel="alternate" hreflang="x-default" href="${SITE}">
-<meta property="og:title" content="${esc(w.heading)}">
-<meta property="og:description" content="${esc(w.intro)}">
 <meta name="color-scheme" content="light dark">
 <script type="application/ld+json">${safeJson(structured)}</script>
 <style>${css}</style>
