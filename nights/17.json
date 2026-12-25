@@ -1,0 +1,411 @@
+{
+ "night": 17,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 20,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-6739"
+   ],
+   "withdrawal": 5200,
+   "text": {
+    "en": "A-6739 withdrew $5,200 to an address it has used for two years.",
+    "fa": "⁦A-6739⁩ مبلغ ۵٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 38,
+   "kind": "system",
+   "level": "warn",
+   "count": 6,
+   "text": {
+    "en": "Bank connection slow: 6 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۶ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 3,
+   "at": 83,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 6,
+   "text": {
+    "en": "VELLA node: 6 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۶ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 4,
+   "at": 90,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-8853"
+   ],
+   "text": {
+    "en": "A-8853: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-8853⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 5,
+   "at": 134,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7779"
+   ],
+   "deposit": 19700,
+   "text": {
+    "en": "Deposit of $19,700 for A-7779, from the address it always uses.",
+    "fa": "واریز ۱۹٬۷۰۰ دلار به ⁦A-7779⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 154,
+   "kind": "system",
+   "level": "info",
+   "count": 52,
+   "text": {
+    "en": "Nightly backup finished, 52 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۲ گیگابایت."
+   }
+  },
+  {
+   "id": 7,
+   "at": 180,
+   "kind": "system",
+   "level": "warn",
+   "coin": "VELLA",
+   "text": {
+    "en": "VELLA node restarted, as planned. It now reads the last hours again.",
+    "fa": "نود ⁦VELLA⁩ طبق برنامه ری‌استارت شد. حالا چند ساعت آخر را دوباره می‌خواند."
+   }
+  },
+  {
+   "id": 8,
+   "at": 192,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1148"
+   ],
+   "withdrawal": 3800,
+   "text": {
+    "en": "A-1148 withdrew $3,800 to an address it has used for two years.",
+    "fa": "⁦A-1148⁩ مبلغ ۳٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 9,
+   "at": 194,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-9388"
+   ],
+   "coin": "VELLA",
+   "deposit": 13000,
+   "text": {
+    "en": "Deposit of $13,000 for A-9388 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۱۳٬۰۰۰ دلار برای ⁦A-9388⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 10,
+   "at": 211,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-2474"
+   ],
+   "coin": "VELLA",
+   "deposit": 6400,
+   "text": {
+    "en": "Deposit of $6,400 for A-2474 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۶٬۴۰۰ دلار برای ⁦A-2474⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 11,
+   "at": 215,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 6,
+   "text": {
+    "en": "VELLA moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 12,
+   "at": 235,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-4820"
+   ],
+   "coin": "VELLA",
+   "deposit": 6000,
+   "text": {
+    "en": "Deposit of $6,000 for A-4820 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۶٬۰۰۰ دلار برای ⁦A-4820⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 13,
+   "at": 243,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4828"
+   ],
+   "deposit": 19100,
+   "text": {
+    "en": "Deposit of $19,100 for A-4828, from the address it always uses.",
+    "fa": "واریز ۱۹٬۱۰۰ دلار به ⁦A-4828⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 14,
+   "at": 259,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-2506"
+   ],
+   "coin": "VELLA",
+   "deposit": 16000,
+   "text": {
+    "en": "Deposit of $16,000 for A-2506 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۱۶٬۰۰۰ دلار برای ⁦A-2506⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 15,
+   "at": 263,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9672"
+   ],
+   "withdrawal": 3900,
+   "text": {
+    "en": "A-9672 withdrew $3,900 to an address it has used for two years.",
+    "fa": "⁦A-9672⁩ مبلغ ۳٬۹۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 16,
+   "at": 276,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-8559"
+   ],
+   "coin": "VELLA",
+   "deposit": 5700,
+   "text": {
+    "en": "Deposit of $5,700 for A-8559 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۵٬۷۰۰ دلار برای ⁦A-8559⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 17,
+   "at": 299,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7123"
+   ],
+   "coin": "VELLA",
+   "deposit": 3100,
+   "text": {
+    "en": "Deposit of $3,100 for A-7123 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۳٬۱۰۰ دلار برای ⁦A-7123⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 18,
+   "at": 309,
+   "kind": "system",
+   "level": "warn",
+   "count": 4,
+   "text": {
+    "en": "The daily-report timer started 4 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۴ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 19,
+   "at": 326,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-4368"
+   ],
+   "coin": "VELLA",
+   "deposit": 17100,
+   "text": {
+    "en": "Deposit of $17,100 for A-4368 reported a second time, same transaction number. Credited once, the second report was dropped.",
+    "fa": "واریز ۱۷٬۱۰۰ دلار برای ⁦A-4368⁩ دوباره گزارش شد، با همان شماره‌ی تراکنش. یک بار به حساب نشسته و گزارش دوم کنار رفته."
+   }
+  },
+  {
+   "id": 20,
+   "at": 337,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2383"
+   ],
+   "withdrawal": 6800,
+   "text": {
+    "en": "A-2383 withdrew $6,800 to an address it has used for two years.",
+    "fa": "⁦A-2383⁩ مبلغ ۶٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 21,
+   "at": 357,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-1314"
+   ],
+   "text": {
+    "en": "A-1314: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-1314⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 22,
+   "at": 365,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "text": {
+    "en": "VELLA: books and chain compared after the restart. Difference: $0.",
+    "fa": "⁦VELLA⁩: بعد از ری‌استارت، دفتر و زنجیره مقایسه شد. اختلاف: صفر."
+   }
+  },
+  {
+   "id": 23,
+   "at": 391,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 4,
+   "text": {
+    "en": "MIRKO moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 24,
+   "at": 413,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2181"
+   ],
+   "deposit": 4600,
+   "text": {
+    "en": "Deposit of $4,600 for A-2181, from the address it always uses.",
+    "fa": "واریز ۴٬۶۰۰ دلار به ⁦A-2181⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 25,
+   "at": 437,
+   "kind": "system",
+   "level": "warn",
+   "count": 72,
+   "text": {
+    "en": "Log server: disk 72% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۲٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 26,
+   "at": 469,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9458"
+   ],
+   "withdrawal": 3300,
+   "text": {
+    "en": "A-9458 withdrew $3,300 to an address it has used for two years.",
+    "fa": "⁦A-9458⁩ مبلغ ۳٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 27,
+   "at": 497,
+   "kind": "system",
+   "level": "warn",
+   "count": 19,
+   "text": {
+    "en": "Bank connection slow: 19 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۹ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 530,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 5,
+   "text": {
+    "en": "VELLA node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 29,
+   "at": 548,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-6892"
+   ],
+   "text": {
+    "en": "A-6892: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-6892⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 575,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1567"
+   ],
+   "deposit": 4000,
+   "text": {
+    "en": "Deposit of $4,000 for A-1567, from the address it always uses.",
+    "fa": "واریز ۴٬۰۰۰ دلار به ⁦A-1567⁩، از همان آدرس همیشگی."
+   }
+  }
+ ],
+ "truth": {
+  "name": "planned-restart",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "After a planned restart the node read old deposits again. Each one was credited once.",
+   "fa": "نود بعد از ری‌استارت برنامه‌ریزی‌شده واریزهای قبلی را دوباره خواند. هر کدام فقط یک بار به حساب نشست."
+  }
+ }
+}

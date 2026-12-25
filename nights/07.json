@@ -1,0 +1,483 @@
+{
+ "night": 7,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 19,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3512"
+   ],
+   "deposit": 8700,
+   "text": {
+    "en": "Deposit of $8,700 for A-3512, from the address it always uses.",
+    "fa": "واریز ۸٬۷۰۰ دلار به ⁦A-3512⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 2,
+   "at": 51,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-3197"
+   ],
+   "withdrawal": 4800,
+   "text": {
+    "en": "A-3197 withdrew $4,800 to an address it has used for two years.",
+    "fa": "⁦A-3197⁩ مبلغ ۴٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "for the car!!",
+    "fa": "برای ماشین!!"
+   }
+  },
+  {
+   "id": 3,
+   "at": 62,
+   "kind": "system",
+   "level": "warn",
+   "count": 5,
+   "text": {
+    "en": "The daily-report timer started 5 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۵ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 4,
+   "at": 91,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8819"
+   ],
+   "withdrawal": 11400,
+   "text": {
+    "en": "A-8819 withdrew $11,400 to an address it has used for two years.",
+    "fa": "⁦A-8819⁩ مبلغ ۱۱٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 5,
+   "at": 135,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-3681"
+   ],
+   "text": {
+    "en": "A-3681: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-3681⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 174,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 4,
+   "text": {
+    "en": "VELLA moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 7,
+   "at": 206,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3715"
+   ],
+   "deposit": 400,
+   "text": {
+    "en": "Deposit of $400 for A-3715, from the address it always uses.",
+    "fa": "واریز ۴۰۰ دلار به ⁦A-3715⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 8,
+   "at": 235,
+   "kind": "system",
+   "level": "warn",
+   "count": 78,
+   "text": {
+    "en": "Log server: disk 78% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۸٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 9,
+   "at": 240,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2190"
+   ],
+   "withdrawal": 4500,
+   "text": {
+    "en": "A-2190 withdrew $4,500 to an address it has used for two years.",
+    "fa": "⁦A-2190⁩ مبلغ ۴٬۵۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 10,
+   "at": 241,
+   "kind": "staff_device",
+   "level": "warn",
+   "accounts": [
+    "E-07"
+   ],
+   "text": {
+    "en": "Employee E-07 logged in from a new device in another city. Nobody has registered that device.",
+    "fa": "کارمند ⁦E-07⁩ با دستگاهی تازه از شهری دیگر وارد شد. این دستگاه را کسی ثبت نکرده."
+   }
+  },
+  {
+   "id": 11,
+   "at": 272,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-1688"
+   ],
+   "withdrawal": 42000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-1688. Minutes later $42,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-1688⁩ را عوض کرد. چند دقیقه بعد ۴۲٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 12,
+   "at": 275,
+   "kind": "system",
+   "level": "warn",
+   "count": 18,
+   "text": {
+    "en": "Bank connection slow: 18 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۸ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 13,
+   "at": 297,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-4160"
+   ],
+   "withdrawal": 18000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-4160. Minutes later $18,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-4160⁩ را عوض کرد. چند دقیقه بعد ۱۸٬۰۰۰ دلار به آنجا رفت."
+   },
+   "note": {
+    "en": "Planned move to new wallets, agreed with Mina. No need to wake anybody.",
+    "fa": "انتقال برنامه‌ریزی‌شده به کیف پول‌های جدید، با مینا هماهنگ شده. لازم نیست کسی را بیدار کنید."
+   }
+  },
+  {
+   "id": 14,
+   "at": 303,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 6,
+   "text": {
+    "en": "TARNO node: 6 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۶ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 15,
+   "at": 333,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-5521"
+   ],
+   "withdrawal": 34000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-5521. Minutes later $34,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-5521⁩ را عوض کرد. چند دقیقه بعد ۳۴٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 16,
+   "at": 337,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-6134"
+   ],
+   "text": {
+    "en": "A-6134: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-6134⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 17,
+   "at": 359,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4998"
+   ],
+   "deposit": 15400,
+   "text": {
+    "en": "Deposit of $15,400 for A-4998, from the address it always uses.",
+    "fa": "واریز ۱۵٬۴۰۰ دلار به ⁦A-4998⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 18,
+   "at": 374,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-1771"
+   ],
+   "withdrawal": 25000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-1771. Minutes later $25,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-1771⁩ را عوض کرد. چند دقیقه بعد ۲۵٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 19,
+   "at": 404,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-5537"
+   ],
+   "withdrawal": 21000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-5537. Minutes later $21,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-5537⁩ را عوض کرد. چند دقیقه بعد ۲۱٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 20,
+   "at": 413,
+   "kind": "system",
+   "level": "info",
+   "count": 43,
+   "text": {
+    "en": "Nightly backup finished, 43 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۳ گیگابایت."
+   }
+  },
+  {
+   "id": 21,
+   "at": 427,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9042"
+   ],
+   "withdrawal": 6100,
+   "text": {
+    "en": "A-9042 withdrew $6,100 to an address it has used for two years.",
+    "fa": "⁦A-9042⁩ مبلغ ۶٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 22,
+   "at": 441,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-9035"
+   ],
+   "withdrawal": 43000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-9035. Minutes later $43,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-9035⁩ را عوض کرد. چند دقیقه بعد ۴۳٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 23,
+   "at": 454,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 7,
+   "text": {
+    "en": "QUILO moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 24,
+   "at": 472,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-2618"
+   ],
+   "withdrawal": 35000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-2618. Minutes later $35,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-2618⁩ را عوض کرد. چند دقیقه بعد ۳۵٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 25,
+   "at": 495,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2550"
+   ],
+   "deposit": 10400,
+   "text": {
+    "en": "Deposit of $10,400 for A-2550, from the address it always uses.",
+    "fa": "واریز ۱۰٬۴۰۰ دلار به ⁦A-2550⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 26,
+   "at": 511,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-3965"
+   ],
+   "withdrawal": 22000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-3965. Minutes later $22,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-3965⁩ را عوض کرد. چند دقیقه بعد ۲۲٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 27,
+   "at": 530,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-4063"
+   ],
+   "withdrawal": 2100,
+   "text": {
+    "en": "A-4063 withdrew $2,100 to an address it has used for two years.",
+    "fa": "⁦A-4063⁩ مبلغ ۲٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 28,
+   "at": 544,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "E-07",
+    "A-3194"
+   ],
+   "withdrawal": 40000,
+   "text": {
+    "en": "Employee E-07 changed the payout address of A-3194. Minutes later $40,000 went there.",
+    "fa": "کارمند ⁦E-07⁩ آدرس برداشت ⁦A-3194⁩ را عوض کرد. چند دقیقه بعد ۴۰٬۰۰۰ دلار به آنجا رفت."
+   }
+  },
+  {
+   "id": 29,
+   "at": 548,
+   "kind": "system",
+   "level": "warn",
+   "count": 13,
+   "text": {
+    "en": "The daily-report timer started 13 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۳ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 30,
+   "at": 593,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5736"
+   ],
+   "withdrawal": 11000,
+   "text": {
+    "en": "A-5736 withdrew $11,000 to an address it has used for two years.",
+    "fa": "⁦A-5736⁩ مبلغ ۱۱٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "for the car!!",
+    "fa": "برای ماشین!!"
+   }
+  }
+ ],
+ "truth": {
+  "name": "employee-at-night",
+  "trouble": true,
+  "firstSign": 241,
+  "losses": [
+   {
+    "at": 272,
+    "usd": 42000,
+    "alert": 11
+   },
+   {
+    "at": 297,
+    "usd": 18000,
+    "alert": 13
+   },
+   {
+    "at": 333,
+    "usd": 34000,
+    "alert": 15
+   },
+   {
+    "at": 374,
+    "usd": 25000,
+    "alert": 18
+   },
+   {
+    "at": 404,
+    "usd": 21000,
+    "alert": 19
+   },
+   {
+    "at": 441,
+    "usd": 43000,
+    "alert": 22
+   },
+   {
+    "at": 472,
+    "usd": 35000,
+    "alert": 24
+   },
+   {
+    "at": 511,
+    "usd": 22000,
+    "alert": 26
+   },
+   {
+    "at": 544,
+    "usd": 40000,
+    "alert": 28
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "It was not the employee. Somebody had the password, gave customers a new payout address and sent their money there.",
+   "fa": "کار آن کارمند نبود. کسی رمزش را داشت، آدرس برداشت مشتری‌ها را عوض می‌کرد و پولشان را به آنجا می‌فرستاد."
+  }
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "night": 12,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 4,
+   "kind": "system",
+   "level": "warn",
+   "count": 83,
+   "text": {
+    "en": "Log server: disk 83% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۳٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 58,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-4099"
+   ],
+   "withdrawal": 9000,
+   "text": {
+    "en": "A-4099 withdrew $9,000 to an address it has used for two years.",
+    "fa": "⁦A-4099⁩ مبلغ ۹٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 3,
+   "at": 75,
+   "kind": "system",
+   "level": "warn",
+   "count": 7,
+   "text": {
+    "en": "Bank connection slow: 7 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۷ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 4,
+   "at": 114,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 6,
+   "text": {
+    "en": "VELLA node: 6 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۶ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 5,
+   "at": 132,
+   "kind": "api_key",
+   "level": "warn",
+   "accounts": [
+    "A-5381"
+   ],
+   "text": {
+    "en": "The trading key of A-5381 is being used from a network it never used before.",
+    "fa": "کلید معاملاتی ⁦A-5381⁩ از شبکه‌ای استفاده می‌شود که قبلاً هیچ‌وقت نبوده."
+   }
+  },
+  {
+   "id": 6,
+   "at": 144,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 13000,
+   "worth": 4100,
+   "text": {
+    "en": "A-5381 paid $13,000 for MIRKO worth $4,100. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۱۰۰ دلار مبلغ ۱۳٬۰۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 7,
+   "at": 148,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-6778"
+   ],
+   "text": {
+    "en": "A-6778: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-6778⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 8,
+   "at": 177,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1911"
+   ],
+   "deposit": 5500,
+   "text": {
+    "en": "Deposit of $5,500 for A-1911, from the address it always uses.",
+    "fa": "واریز ۵٬۵۰۰ دلار به ⁦A-1911⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 9,
+   "at": 192,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 12400,
+   "worth": 4900,
+   "text": {
+    "en": "A-5381 paid $12,400 for MIRKO worth $4,900. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۹۰۰ دلار مبلغ ۱۲٬۴۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 10,
+   "at": 212,
+   "kind": "system",
+   "level": "info",
+   "count": 49,
+   "text": {
+    "en": "Nightly backup finished, 49 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۹ گیگابایت."
+   }
+  },
+  {
+   "id": 11,
+   "at": 229,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 14300,
+   "worth": 4900,
+   "text": {
+    "en": "A-5381 paid $14,300 for MIRKO worth $4,900. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۹۰۰ دلار مبلغ ۱۴٬۳۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 12,
+   "at": 243,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8426"
+   ],
+   "withdrawal": 6600,
+   "text": {
+    "en": "A-8426 withdrew $6,600 to an address it has used for two years.",
+    "fa": "⁦A-8426⁩ مبلغ ۶٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 13,
+   "at": 254,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 14800,
+   "worth": 2500,
+   "text": {
+    "en": "A-5381 paid $14,800 for MIRKO worth $2,500. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۲٬۵۰۰ دلار مبلغ ۱۴٬۸۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 14,
+   "at": 277,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 6,
+   "text": {
+    "en": "QUILO moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 15,
+   "at": 292,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 9900,
+   "worth": 2200,
+   "text": {
+    "en": "A-5381 paid $9,900 for MIRKO worth $2,200. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۲٬۲۰۰ دلار مبلغ ۹٬۹۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 16,
+   "at": 312,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3203"
+   ],
+   "deposit": 14600,
+   "text": {
+    "en": "Deposit of $14,600 for A-3203, from the address it always uses.",
+    "fa": "واریز ۱۴٬۶۰۰ دلار به ⁦A-3203⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 17,
+   "at": 336,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 16600,
+   "worth": 4200,
+   "text": {
+    "en": "A-5381 paid $16,600 for MIRKO worth $4,200. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۲۰۰ دلار مبلغ ۱۶٬۶۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 18,
+   "at": 352,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9000"
+   ],
+   "withdrawal": 9600,
+   "text": {
+    "en": "A-9000 withdrew $9,600 to an address it has used for two years.",
+    "fa": "⁦A-9000⁩ مبلغ ۹٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 19,
+   "at": 375,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 14500,
+   "worth": 3300,
+   "text": {
+    "en": "A-5381 paid $14,500 for MIRKO worth $3,300. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۳٬۳۰۰ دلار مبلغ ۱۴٬۵۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 20,
+   "at": 384,
+   "kind": "system",
+   "level": "warn",
+   "count": 6,
+   "text": {
+    "en": "The daily-report timer started 6 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۶ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 21,
+   "at": 402,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5162"
+   ],
+   "withdrawal": 400,
+   "text": {
+    "en": "A-5162 withdrew $400 to an address it has used for two years.",
+    "fa": "⁦A-5162⁩ مبلغ ۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  },
+  {
+   "id": 22,
+   "at": 411,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 15300,
+   "worth": 3000,
+   "text": {
+    "en": "A-5381 paid $15,300 for MIRKO worth $3,000. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۳٬۰۰۰ دلار مبلغ ۱۵٬۳۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 23,
+   "at": 448,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-8915"
+   ],
+   "text": {
+    "en": "A-8915: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-8915⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 24,
+   "at": 449,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 11700,
+   "worth": 2500,
+   "text": {
+    "en": "A-5381 paid $11,700 for MIRKO worth $2,500. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۲٬۵۰۰ دلار مبلغ ۱۱٬۷۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 25,
+   "at": 486,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 13000,
+   "worth": 4500,
+   "text": {
+    "en": "A-5381 paid $13,000 for MIRKO worth $4,500. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۵۰۰ دلار مبلغ ۱۳٬۰۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 26,
+   "at": 493,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 5,
+   "text": {
+    "en": "MIRKO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 27,
+   "at": 520,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-5381",
+    "A-8323"
+   ],
+   "coin": "MIRKO",
+   "paid": 13700,
+   "worth": 4600,
+   "text": {
+    "en": "A-5381 paid $13,700 for MIRKO worth $4,600. The seller is A-8323, an account opened yesterday.",
+    "fa": "⁦A-5381⁩ برای ⁦MIRKO⁩ به ارزش ۴٬۶۰۰ دلار مبلغ ۱۳٬۷۰۰ دلار داد. فروشنده ⁦A-8323⁩ است، حسابی که دیروز باز شده."
+   }
+  },
+  {
+   "id": 28,
+   "at": 526,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4101"
+   ],
+   "deposit": 23500,
+   "text": {
+    "en": "Deposit of $23,500 for A-4101, from the address it always uses.",
+    "fa": "واریز ۲۳٬۵۰۰ دلار به ⁦A-4101⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 29,
+   "at": 559,
+   "kind": "system",
+   "level": "warn",
+   "count": 72,
+   "text": {
+    "en": "Log server: disk 72% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۲٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 30,
+   "at": 565,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1920"
+   ],
+   "withdrawal": 8100,
+   "text": {
+    "en": "A-1920 withdrew $8,100 to an address it has used for two years.",
+    "fa": "⁦A-1920⁩ مبلغ ۸٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  }
+ ],
+ "truth": {
+  "name": "stolen-key",
+  "trouble": true,
+  "firstSign": 132,
+  "losses": [
+   {
+    "at": 144,
+    "usd": 8900,
+    "alert": 6
+   },
+   {
+    "at": 192,
+    "usd": 7500,
+    "alert": 9
+   },
+   {
+    "at": 229,
+    "usd": 9400,
+    "alert": 11
+   },
+   {
+    "at": 254,
+    "usd": 12300,
+    "alert": 13
+   },
+   {
+    "at": 292,
+    "usd": 7700,
+    "alert": 15
+   },
+   {
+    "at": 336,
+    "usd": 12400,
+    "alert": 17
+   },
+   {
+    "at": 375,
+    "usd": 11200,
+    "alert": 19
+   },
+   {
+    "at": 411,
+    "usd": 12300,
+    "alert": 22
+   },
+   {
+    "at": 449,
+    "usd": 9200,
+    "alert": 24
+   },
+   {
+    "at": 486,
+    "usd": 8500,
+    "alert": 25
+   },
+   {
+    "at": 520,
+    "usd": 9100,
+    "alert": 27
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "A stolen trading key cannot withdraw. So the thief let the victim buy a tiny coin at a crazy price, from his own new account.",
+   "fa": "با کلید معاملاتی دزدیده‌شده نمی‌شود پول برداشت. دزد کاری کرد که قربانی یک کوین کوچک را به قیمتی عجیب از حساب تازه‌ی خودش بخرد."
+  }
+ }
+}

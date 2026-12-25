@@ -1,0 +1,473 @@
+{
+ "night": 1,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 35,
+   "kind": "system",
+   "level": "warn",
+   "count": 10,
+   "text": {
+    "en": "The daily-report timer started 10 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۰ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 2,
+   "at": 61,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7976"
+   ],
+   "withdrawal": 13400,
+   "text": {
+    "en": "A-7976 withdrew $13,400 to an address it has used for two years.",
+    "fa": "⁦A-7976⁩ مبلغ ۱۳٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 3,
+   "at": 98,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-1904"
+   ],
+   "text": {
+    "en": "A-1904: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-1904⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 4,
+   "at": 131,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 5,
+   "text": {
+    "en": "MIRKO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 5,
+   "at": 163,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3795"
+   ],
+   "deposit": 20900,
+   "text": {
+    "en": "Deposit of $20,900 for A-3795, from the address it always uses.",
+    "fa": "واریز ۲۰٬۹۰۰ دلار به ⁦A-3795⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 208,
+   "kind": "system",
+   "level": "warn",
+   "count": 85,
+   "text": {
+    "en": "Log server: disk 85% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۵٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 7,
+   "at": 230,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-9315"
+   ],
+   "coin": "QUILO",
+   "deposit": 29000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $29,000 for A-9315 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۲۹٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-9315⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 8,
+   "at": 241,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-9315"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 29000,
+   "text": {
+    "en": "A-9315 withdrew $29,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-9315⁩ مبلغ ۲۹٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 9,
+   "at": 257,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-3394"
+   ],
+   "withdrawal": 8100,
+   "text": {
+    "en": "A-3394 withdrew $8,100 to an address it has used for two years.",
+    "fa": "⁦A-3394⁩ مبلغ ۸٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 10,
+   "at": 265,
+   "kind": "system",
+   "level": "warn",
+   "count": 14,
+   "text": {
+    "en": "Bank connection slow: 14 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۴ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 11,
+   "at": 273,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-9169"
+   ],
+   "coin": "QUILO",
+   "deposit": 34000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $34,000 for A-9169 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۳۴٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-9169⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 12,
+   "at": 284,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-9169"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 34000,
+   "text": {
+    "en": "A-9169 withdrew $34,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-9169⁩ مبلغ ۳۴٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 13,
+   "at": 300,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦QUILO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 14,
+   "at": 323,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-3354"
+   ],
+   "coin": "QUILO",
+   "deposit": 35000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $35,000 for A-3354 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۳۵٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-3354⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 15,
+   "at": 334,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-3354"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 35000,
+   "text": {
+    "en": "A-3354 withdrew $35,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-3354⁩ مبلغ ۳۵٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 16,
+   "at": 343,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4873"
+   ],
+   "text": {
+    "en": "A-4873: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4873⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 17,
+   "at": 366,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-7477"
+   ],
+   "coin": "QUILO",
+   "deposit": 35000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $35,000 for A-7477 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۳۵٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-7477⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 18,
+   "at": 377,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7477"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 35000,
+   "text": {
+    "en": "A-7477 withdrew $35,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-7477⁩ مبلغ ۳۵٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 19,
+   "at": 395,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7855"
+   ],
+   "deposit": 15500,
+   "text": {
+    "en": "Deposit of $15,500 for A-7855, from the address it always uses.",
+    "fa": "واریز ۱۵٬۵۰۰ دلار به ⁦A-7855⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 20,
+   "at": 418,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-7700"
+   ],
+   "coin": "QUILO",
+   "deposit": 40000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $40,000 for A-7700 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۴۰٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-7700⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 21,
+   "at": 419,
+   "kind": "system",
+   "level": "info",
+   "count": 51,
+   "text": {
+    "en": "Nightly backup finished, 51 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۱ گیگابایت."
+   }
+  },
+  {
+   "id": 22,
+   "at": 429,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7700"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 40000,
+   "text": {
+    "en": "A-7700 withdrew $40,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-7700⁩ مبلغ ۴۰٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 23,
+   "at": 448,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1939"
+   ],
+   "withdrawal": 6600,
+   "text": {
+    "en": "A-1939 withdrew $6,600 to an address it has used for two years.",
+    "fa": "⁦A-1939⁩ مبلغ ۶٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 24,
+   "at": 463,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-1597"
+   ],
+   "coin": "QUILO",
+   "deposit": 33000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $33,000 for A-1597 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۳۳٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-1597⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 25,
+   "at": 474,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-1597"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 33000,
+   "text": {
+    "en": "A-1597 withdrew $33,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-1597⁩ مبلغ ۳۳٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 26,
+   "at": 501,
+   "kind": "confirmations",
+   "level": "warn",
+   "accounts": [
+    "A-7078"
+   ],
+   "coin": "QUILO",
+   "deposit": 33000,
+   "count": 1,
+   "text": {
+    "en": "QUILO deposit of $33,000 for A-7078 credited after 1 confirmation. Our rule is 20.",
+    "fa": "واریز ۳۳٬۰۰۰ دلار با ⁦QUILO⁩ بعد از ۱ تأیید به حساب ⁦A-7078⁩ نشست. قانون ما ۲۰ تأیید است."
+   }
+  },
+  {
+   "id": 27,
+   "at": 505,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 3,
+   "text": {
+    "en": "QUILO moved 3% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۳٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 28,
+   "at": 512,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7078"
+   ],
+   "coin": "QUILO",
+   "withdrawal": 33000,
+   "text": {
+    "en": "A-7078 withdrew $33,000. Now the QUILO deposit it came from has vanished from the chain.",
+    "fa": "⁦A-7078⁩ مبلغ ۳۳٬۰۰۰ دلار برداشت کرد. حالا واریز ⁦QUILO⁩ که این پول از آن بود، از زنجیره ناپدید شده."
+   }
+  },
+  {
+   "id": 29,
+   "at": 540,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3962"
+   ],
+   "deposit": 24500,
+   "text": {
+    "en": "Deposit of $24,500 for A-3962, from the address it always uses.",
+    "fa": "واریز ۲۴٬۵۰۰ دلار به ⁦A-3962⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 561,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8821"
+   ],
+   "withdrawal": 10200,
+   "text": {
+    "en": "A-8821 withdrew $10,200 to an address it has used for two years.",
+    "fa": "⁦A-8821⁩ مبلغ ۱۰٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "too-early",
+  "trouble": true,
+  "firstSign": 230,
+  "losses": [
+   {
+    "at": 241,
+    "usd": 29000,
+    "alert": 8
+   },
+   {
+    "at": 284,
+    "usd": 34000,
+    "alert": 12
+   },
+   {
+    "at": 334,
+    "usd": 35000,
+    "alert": 15
+   },
+   {
+    "at": 377,
+    "usd": 35000,
+    "alert": 18
+   },
+   {
+    "at": 429,
+    "usd": 40000,
+    "alert": 22
+   },
+   {
+    "at": 474,
+    "usd": 33000,
+    "alert": 25
+   },
+   {
+    "at": 512,
+    "usd": 33000,
+    "alert": 28
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "Deposits were credited after one confirmation instead of twenty. The thief withdrew at once, then his deposit disappeared from the chain.",
+   "fa": "واریزها به جای بیست تأیید با یک تأیید به حساب می‌نشست. دزد فوری برداشت می‌کرد و بعد واریزش از زنجیره محو می‌شد."
+  }
+ }
+}

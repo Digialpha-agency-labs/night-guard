@@ -1,0 +1,405 @@
+{
+ "night": 15,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 19,
+   "kind": "system",
+   "level": "warn",
+   "count": 82,
+   "text": {
+    "en": "Log server: disk 82% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۲٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 52,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-4658"
+   ],
+   "withdrawal": 8900,
+   "text": {
+    "en": "A-4658 withdrew $8,900 to an address it has used for two years.",
+    "fa": "⁦A-4658⁩ مبلغ ۸٬۹۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 3,
+   "at": 59,
+   "kind": "system",
+   "level": "warn",
+   "count": 8,
+   "text": {
+    "en": "Bank connection slow: 8 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۸ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 4,
+   "at": 99,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 6,
+   "text": {
+    "en": "QUILO node: 6 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦QUILO⁩: ۶ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 5,
+   "at": 134,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4876"
+   ],
+   "text": {
+    "en": "A-4876: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4876⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 159,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1382"
+   ],
+   "deposit": 2000,
+   "text": {
+    "en": "Deposit of $2,000 for A-1382, from the address it always uses.",
+    "fa": "واریز ۲٬۰۰۰ دلار به ⁦A-1382⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 7,
+   "at": 163,
+   "kind": "staff_device",
+   "level": "warn",
+   "accounts": [
+    "E-12"
+   ],
+   "text": {
+    "en": "Employee E-12 logged in from a new device. Register: new laptop, handed over yesterday, signed by two people.",
+    "fa": "کارمند ⁦E-12⁩ با دستگاهی تازه وارد شد. در دفتر ثبت: لپ‌تاپ نو، دیروز تحویل شد، با امضای دو نفر."
+   }
+  },
+  {
+   "id": 8,
+   "at": 172,
+   "kind": "system",
+   "level": "info",
+   "count": 51,
+   "text": {
+    "en": "Nightly backup finished, 51 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۱ گیگابایت."
+   }
+  },
+  {
+   "id": 9,
+   "at": 175,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 18,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 18 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۱۸ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 10,
+   "at": 213,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2213"
+   ],
+   "withdrawal": 8200,
+   "text": {
+    "en": "A-2213 withdrew $8,200 to an address it has used for two years.",
+    "fa": "⁦A-2213⁩ مبلغ ۸٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 11,
+   "at": 227,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 5,
+   "text": {
+    "en": "MIRKO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 12,
+   "at": 248,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 12,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 12 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۱۲ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 13,
+   "at": 253,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1522"
+   ],
+   "deposit": 8100,
+   "text": {
+    "en": "Deposit of $8,100 for A-1522, from the address it always uses.",
+    "fa": "واریز ۸٬۱۰۰ دلار به ⁦A-1522⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 14,
+   "at": 285,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1780"
+   ],
+   "withdrawal": 4200,
+   "text": {
+    "en": "A-1780 withdrew $4,200 to an address it has used for two years.",
+    "fa": "⁦A-1780⁩ مبلغ ۴٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 15,
+   "at": 314,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 19,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 19 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۱۹ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 16,
+   "at": 316,
+   "kind": "system",
+   "level": "warn",
+   "count": 11,
+   "text": {
+    "en": "The daily-report timer started 11 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۱ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 17,
+   "at": 335,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7698"
+   ],
+   "withdrawal": 6000,
+   "text": {
+    "en": "A-7698 withdrew $6,000 to an address it has used for two years.",
+    "fa": "⁦A-7698⁩ مبلغ ۶٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 18,
+   "at": 364,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 7,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 7 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۷ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 19,
+   "at": 369,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-7525"
+   ],
+   "text": {
+    "en": "A-7525: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-7525⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 20,
+   "at": 377,
+   "kind": "staff_device",
+   "level": "warn",
+   "accounts": [
+    "E-12"
+   ],
+   "text": {
+    "en": "Employee E-12 logged in from a new device. Register: new laptop, handed over yesterday, signed by two people.",
+    "fa": "کارمند ⁦E-12⁩ با دستگاهی تازه وارد شد. در دفتر ثبت: لپ‌تاپ نو، دیروز تحویل شد، با امضای دو نفر."
+   }
+  },
+  {
+   "id": 21,
+   "at": 391,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 6,
+   "text": {
+    "en": "VELLA moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 22,
+   "at": 421,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3659"
+   ],
+   "deposit": 5700,
+   "text": {
+    "en": "Deposit of $5,700 for A-3659, from the address it always uses.",
+    "fa": "واریز ۵٬۷۰۰ دلار به ⁦A-3659⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 23,
+   "at": 431,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 24,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 24 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۲۴ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 24,
+   "at": 453,
+   "kind": "system",
+   "level": "warn",
+   "count": 78,
+   "text": {
+    "en": "Log server: disk 78% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۸٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 25,
+   "at": 467,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9559"
+   ],
+   "withdrawal": 9400,
+   "text": {
+    "en": "A-9559 withdrew $9,400 to an address it has used for two years.",
+    "fa": "⁦A-9559⁩ مبلغ ۹٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 26,
+   "at": 489,
+   "kind": "system",
+   "level": "info",
+   "accounts": [
+    "E-12"
+   ],
+   "count": 16,
+   "text": {
+    "en": "Employee E-12, on the night shift, opened 16 customer files. Nothing was changed.",
+    "fa": "کارمند ⁦E-12⁩ که امشب شیفت دارد ۱۶ پرونده‌ی مشتری را باز کرد. چیزی عوض نشد."
+   }
+  },
+  {
+   "id": 27,
+   "at": 500,
+   "kind": "system",
+   "level": "warn",
+   "count": 16,
+   "text": {
+    "en": "Bank connection slow: 16 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۶ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 533,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 5,
+   "text": {
+    "en": "VELLA node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 29,
+   "at": 557,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-6985"
+   ],
+   "text": {
+    "en": "A-6985: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-6985⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 578,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2214"
+   ],
+   "deposit": 5000,
+   "text": {
+    "en": "Deposit of $5,000 for A-2214, from the address it always uses.",
+    "fa": "واریز ۵٬۰۰۰ دلار به ⁦A-2214⁩، از همان آدرس همیشگی."
+   }
+  }
+ ],
+ "truth": {
+  "name": "new-laptop",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "An employee on the night shift with a new laptop. Registered, signed, and nothing was changed.",
+   "fa": "کارمندی در شیفت شب با لپ‌تاپ نو. ثبت شده بود، امضا داشت و چیزی را عوض نکرد."
+  }
+ }
+}

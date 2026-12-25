@@ -1,0 +1,409 @@
+{
+ "night": 9,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 22,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-1772"
+   ],
+   "text": {
+    "en": "A-1772: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-1772⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 2,
+   "at": 49,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5893"
+   ],
+   "deposit": 21100,
+   "text": {
+    "en": "Deposit of $21,100 for A-5893, from the address it always uses.",
+    "fa": "واریز ۲۱٬۱۰۰ دلار به ⁦A-5893⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 3,
+   "at": 75,
+   "kind": "system",
+   "level": "info",
+   "count": 43,
+   "text": {
+    "en": "Nightly backup finished, 43 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۳ گیگابایت."
+   }
+  },
+  {
+   "id": 4,
+   "at": 80,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8229"
+   ],
+   "withdrawal": 6700,
+   "text": {
+    "en": "A-8229 withdrew $6,700 to an address it has used for two years.",
+    "fa": "⁦A-8229⁩ مبلغ ۶٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 5,
+   "at": 109,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 6,
+   "text": {
+    "en": "QUILO moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 6,
+   "at": 138,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-6700"
+   ],
+   "deposit": 5700,
+   "text": {
+    "en": "Deposit of $5,700 for A-6700, from the address it always uses.",
+    "fa": "واریز ۵٬۷۰۰ دلار به ⁦A-6700⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 7,
+   "at": 162,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7330"
+   ],
+   "withdrawal": 8100,
+   "text": {
+    "en": "A-7330 withdrew $8,100 to an address it has used for two years.",
+    "fa": "⁦A-7330⁩ مبلغ ۸٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 8,
+   "at": 195,
+   "kind": "confirmations",
+   "level": "warn",
+   "coin": "QUILO",
+   "minutes": 31,
+   "count": 6,
+   "text": {
+    "en": "QUILO chain slow: last block 31 minutes ago. 6 deposits wait for their 20 confirmations. None was credited early.",
+    "fa": "زنجیره‌ی ⁦QUILO⁩ کند است: آخرین بلاک ۳۱ دقیقه پیش. ۶ واریز منتظر ۲۰ تأیید خود هستند. هیچ‌کدام زودتر به حساب ننشسته."
+   }
+  },
+  {
+   "id": 9,
+   "at": 202,
+   "kind": "system",
+   "level": "warn",
+   "count": 4,
+   "text": {
+    "en": "The daily-report timer started 4 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۴ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 10,
+   "at": 208,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7570"
+   ],
+   "withdrawal": 11800,
+   "text": {
+    "en": "A-7570 withdrew $11,800 to an address it has used for two years.",
+    "fa": "⁦A-7570⁩ مبلغ ۱۱٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 11,
+   "at": 240,
+   "kind": "confirmations",
+   "level": "warn",
+   "coin": "QUILO",
+   "minutes": 76,
+   "count": 11,
+   "text": {
+    "en": "QUILO chain slow: last block 76 minutes ago. 11 deposits wait for their 20 confirmations. None was credited early.",
+    "fa": "زنجیره‌ی ⁦QUILO⁩ کند است: آخرین بلاک ۷۶ دقیقه پیش. ۱۱ واریز منتظر ۲۰ تأیید خود هستند. هیچ‌کدام زودتر به حساب ننشسته."
+   }
+  },
+  {
+   "id": 12,
+   "at": 256,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-8217"
+   ],
+   "text": {
+    "en": "A-8217: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-8217⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 13,
+   "at": 262,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 7,
+   "text": {
+    "en": "7 customers ask where their QUILO deposit is. They got the answer: still waiting for the chain.",
+    "fa": "۷ مشتری می‌پرسند واریز ⁦QUILO⁩ آن‌ها کجاست. جواب گرفتند: هنوز منتظر زنجیره‌ایم."
+   }
+  },
+  {
+   "id": 14,
+   "at": 264,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 3,
+   "text": {
+    "en": "QUILO moved 3% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۳٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 15,
+   "at": 294,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1256"
+   ],
+   "deposit": 6000,
+   "text": {
+    "en": "Deposit of $6,000 for A-1256, from the address it always uses.",
+    "fa": "واریز ۶٬۰۰۰ دلار به ⁦A-1256⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 16,
+   "at": 305,
+   "kind": "confirmations",
+   "level": "warn",
+   "coin": "QUILO",
+   "minutes": 48,
+   "count": 17,
+   "text": {
+    "en": "QUILO chain slow: last block 48 minutes ago. 17 deposits wait for their 20 confirmations. None was credited early.",
+    "fa": "زنجیره‌ی ⁦QUILO⁩ کند است: آخرین بلاک ۴۸ دقیقه پیش. ۱۷ واریز منتظر ۲۰ تأیید خود هستند. هیچ‌کدام زودتر به حساب ننشسته."
+   }
+  },
+  {
+   "id": 17,
+   "at": 325,
+   "kind": "system",
+   "level": "warn",
+   "count": 83,
+   "text": {
+    "en": "Log server: disk 83% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۳٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 18,
+   "at": 352,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8373"
+   ],
+   "withdrawal": 3800,
+   "text": {
+    "en": "A-8373 withdrew $3,800 to an address it has used for two years.",
+    "fa": "⁦A-8373⁩ مبلغ ۳٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 19,
+   "at": 380,
+   "kind": "confirmations",
+   "level": "warn",
+   "coin": "QUILO",
+   "minutes": 57,
+   "count": 21,
+   "text": {
+    "en": "QUILO chain slow: last block 57 minutes ago. 21 deposits wait for their 20 confirmations. None was credited early.",
+    "fa": "زنجیره‌ی ⁦QUILO⁩ کند است: آخرین بلاک ۵۷ دقیقه پیش. ۲۱ واریز منتظر ۲۰ تأیید خود هستند. هیچ‌کدام زودتر به حساب ننشسته."
+   }
+  },
+  {
+   "id": 20,
+   "at": 381,
+   "kind": "system",
+   "level": "warn",
+   "count": 19,
+   "text": {
+    "en": "Bank connection slow: 19 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۹ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 21,
+   "at": 390,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 5,
+   "text": {
+    "en": "TARNO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 22,
+   "at": 398,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 16,
+   "text": {
+    "en": "16 customers ask where their QUILO deposit is. They got the answer: still waiting for the chain.",
+    "fa": "۱۶ مشتری می‌پرسند واریز ⁦QUILO⁩ آن‌ها کجاست. جواب گرفتند: هنوز منتظر زنجیره‌ایم."
+   }
+  },
+  {
+   "id": 23,
+   "at": 426,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-9208"
+   ],
+   "text": {
+    "en": "A-9208: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-9208⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 24,
+   "at": 450,
+   "kind": "confirmations",
+   "level": "warn",
+   "coin": "QUILO",
+   "minutes": 39,
+   "count": 14,
+   "text": {
+    "en": "QUILO chain slow: last block 39 minutes ago. 14 deposits wait for their 20 confirmations. None was credited early.",
+    "fa": "زنجیره‌ی ⁦QUILO⁩ کند است: آخرین بلاک ۳۹ دقیقه پیش. ۱۴ واریز منتظر ۲۰ تأیید خود هستند. هیچ‌کدام زودتر به حساب ننشسته."
+   }
+  },
+  {
+   "id": 25,
+   "at": 463,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5764"
+   ],
+   "deposit": 19400,
+   "text": {
+    "en": "Deposit of $19,400 for A-5764, from the address it always uses.",
+    "fa": "واریز ۱۹٬۴۰۰ دلار به ⁦A-5764⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 26,
+   "at": 475,
+   "kind": "system",
+   "level": "info",
+   "count": 54,
+   "text": {
+    "en": "Nightly backup finished, 54 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۴ گیگابایت."
+   }
+  },
+  {
+   "id": 27,
+   "at": 502,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-3181"
+   ],
+   "withdrawal": 11900,
+   "text": {
+    "en": "A-3181 withdrew $11,900 to an address it has used for two years.",
+    "fa": "⁦A-3181⁩ مبلغ ۱۱٬۹۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 28,
+   "at": 520,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 29,
+   "at": 548,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2508"
+   ],
+   "deposit": 5900,
+   "text": {
+    "en": "Deposit of $5,900 for A-2508, from the address it always uses.",
+    "fa": "واریز ۵٬۹۰۰ دلار به ⁦A-2508⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 589,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2380"
+   ],
+   "withdrawal": 10700,
+   "text": {
+    "en": "A-2380 withdrew $10,700 to an address it has used for two years.",
+    "fa": "⁦A-2380⁩ مبلغ ۱۰٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "slow-chain",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "The chain was slow, the deposits waited, and the exchange waited with them. That is how it should be.",
+   "fa": "زنجیره کند بود، واریزها منتظر ماندند و صرافی هم با آن‌ها صبر کرد. درستش همین است."
+  }
+ }
+}

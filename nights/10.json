@@ -1,0 +1,464 @@
+{
+ "night": 10,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 3,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-3652"
+   ],
+   "withdrawal": 10800,
+   "text": {
+    "en": "A-3652 withdrew $10,800 to an address it has used for two years.",
+    "fa": "⁦A-3652⁩ مبلغ ۱۰٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 31,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 9,
+   "signed": 9,
+   "text": {
+    "en": "TARNO payouts, last half hour: 9 ordered, 9 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۹ سفارش، ۹ امضا."
+   }
+  },
+  {
+   "id": 3,
+   "at": 51,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4470"
+   ],
+   "text": {
+    "en": "A-4470: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4470⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 4,
+   "at": 85,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 5,
+   "text": {
+    "en": "MIRKO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 5,
+   "at": 91,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 18,
+   "signed": 18,
+   "text": {
+    "en": "TARNO payouts, last half hour: 18 ordered, 18 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۸ سفارش، ۱۸ امضا."
+   }
+  },
+  {
+   "id": 6,
+   "at": 136,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-9680"
+   ],
+   "deposit": 7100,
+   "text": {
+    "en": "Deposit of $7,100 for A-9680, from the address it always uses.",
+    "fa": "واریز ۷٬۱۰۰ دلار به ⁦A-9680⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 7,
+   "at": 146,
+   "kind": "system",
+   "level": "warn",
+   "count": 85,
+   "text": {
+    "en": "Log server: disk 85% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۵٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 8,
+   "at": 151,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 14,
+   "signed": 14,
+   "text": {
+    "en": "TARNO payouts, last half hour: 14 ordered, 14 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۴ سفارش، ۱۴ امضا."
+   }
+  },
+  {
+   "id": 9,
+   "at": 181,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 17,
+   "signed": 19,
+   "lost": 30000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 17 ordered, 19 signed and sent. No order exists for the rest: $30,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۷ سفارش، ۱۹ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۰٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 10,
+   "at": 200,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7947"
+   ],
+   "withdrawal": 600,
+   "text": {
+    "en": "A-7947 withdrew $600 to an address it has used for two years.",
+    "fa": "⁦A-7947⁩ مبلغ ۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 11,
+   "at": 211,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 12,
+   "signed": 15,
+   "lost": 35000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 12 ordered, 15 signed and sent. No order exists for the rest: $35,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۲ سفارش، ۱۵ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۵٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 12,
+   "at": 240,
+   "kind": "system",
+   "level": "warn",
+   "count": 13,
+   "text": {
+    "en": "Bank connection slow: 13 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۳ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 13,
+   "at": 241,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 11,
+   "signed": 14,
+   "lost": 32000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 11 ordered, 14 signed and sent. No order exists for the rest: $32,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۱ سفارش، ۱۴ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۲٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 14,
+   "at": 270,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 7,
+   "text": {
+    "en": "QUILO node: 7 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦QUILO⁩: ۷ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 15,
+   "at": 299,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-1287"
+   ],
+   "text": {
+    "en": "A-1287: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-1287⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 16,
+   "at": 301,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 15,
+   "signed": 18,
+   "lost": 28000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 15 ordered, 18 signed and sent. No order exists for the rest: $28,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۵ سفارش، ۱۸ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۲۸٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 17,
+   "at": 331,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 15,
+   "signed": 17,
+   "lost": 21000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 15 ordered, 17 signed and sent. No order exists for the rest: $21,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۵ سفارش، ۱۷ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۲۱٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 18,
+   "at": 349,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5992"
+   ],
+   "deposit": 9600,
+   "text": {
+    "en": "Deposit of $9,600 for A-5992, from the address it always uses.",
+    "fa": "واریز ۹٬۶۰۰ دلار به ⁦A-5992⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 19,
+   "at": 376,
+   "kind": "system",
+   "level": "info",
+   "count": 49,
+   "text": {
+    "en": "Nightly backup finished, 49 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۹ گیگابایت."
+   }
+  },
+  {
+   "id": 20,
+   "at": 391,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 16,
+   "signed": 18,
+   "lost": 38000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 16 ordered, 18 signed and sent. No order exists for the rest: $38,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۶ سفارش، ۱۸ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۸٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 21,
+   "at": 410,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-3714"
+   ],
+   "withdrawal": 3100,
+   "text": {
+    "en": "A-3714 withdrew $3,100 to an address it has used for two years.",
+    "fa": "⁦A-3714⁩ مبلغ ۳٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 22,
+   "at": 421,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 16,
+   "signed": 19,
+   "lost": 29000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 16 ordered, 19 signed and sent. No order exists for the rest: $29,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۶ سفارش، ۱۹ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۲۹٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 23,
+   "at": 451,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 17,
+   "signed": 20,
+   "lost": 33000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 17 ordered, 20 signed and sent. No order exists for the rest: $33,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۷ سفارش، ۲۰ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۳٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 24,
+   "at": 453,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 3,
+   "text": {
+    "en": "MIRKO moved 3% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۳٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 25,
+   "at": 488,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3831"
+   ],
+   "deposit": 25400,
+   "text": {
+    "en": "Deposit of $25,400 for A-3831, from the address it always uses.",
+    "fa": "واریز ۲۵٬۴۰۰ دلار به ⁦A-3831⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 26,
+   "at": 511,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 18,
+   "signed": 21,
+   "lost": 19000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 18 ordered, 21 signed and sent. No order exists for the rest: $19,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۸ سفارش، ۲۱ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۱۹٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 27,
+   "at": 522,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-6055"
+   ],
+   "withdrawal": 2600,
+   "text": {
+    "en": "A-6055 withdrew $2,600 to an address it has used for two years.",
+    "fa": "⁦A-6055⁩ مبلغ ۲٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 28,
+   "at": 540,
+   "kind": "system",
+   "level": "warn",
+   "count": 9,
+   "text": {
+    "en": "The daily-report timer started 9 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۹ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 29,
+   "at": 541,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 16,
+   "signed": 19,
+   "lost": 38000,
+   "text": {
+    "en": "TARNO payouts, last half hour: 16 ordered, 19 signed and sent. No order exists for the rest: $38,000.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۶ سفارش، ۱۹ امضا و ارسال. برای بقیه هیچ سفارشی نیست: ۳۸٬۰۰۰ دلار."
+   }
+  },
+  {
+   "id": 30,
+   "at": 588,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9214"
+   ],
+   "withdrawal": 11400,
+   "text": {
+    "en": "A-9214 withdrew $11,400 to an address it has used for two years.",
+    "fa": "⁦A-9214⁩ مبلغ ۱۱٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "signs-too-much",
+  "trouble": true,
+  "firstSign": 181,
+  "losses": [
+   {
+    "at": 181,
+    "usd": 30000,
+    "alert": 9
+   },
+   {
+    "at": 211,
+    "usd": 35000,
+    "alert": 11
+   },
+   {
+    "at": 241,
+    "usd": 32000,
+    "alert": 13
+   },
+   {
+    "at": 301,
+    "usd": 28000,
+    "alert": 16
+   },
+   {
+    "at": 331,
+    "usd": 21000,
+    "alert": 17
+   },
+   {
+    "at": 391,
+    "usd": 38000,
+    "alert": 20
+   },
+   {
+    "at": 421,
+    "usd": 29000,
+    "alert": 22
+   },
+   {
+    "at": 451,
+    "usd": 33000,
+    "alert": 23
+   },
+   {
+    "at": 511,
+    "usd": 19000,
+    "alert": 26
+   },
+   {
+    "at": 541,
+    "usd": 38000,
+    "alert": 29
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "The machine that signs payouts signed more than was ordered. Somebody else was giving it orders too.",
+   "fa": "دستگاهی که برداشت‌ها را امضا می‌کند بیشتر از سفارش‌ها امضا می‌زد. یک نفر دیگر هم به آن دستور می‌داد."
+  }
+ }
+}

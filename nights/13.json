@@ -1,0 +1,424 @@
+{
+ "night": 13,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 16,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-2821"
+   ],
+   "text": {
+    "en": "A-2821: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-2821⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 2,
+   "at": 44,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 3,
+   "at": 60,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-6362"
+   ],
+   "deposit": 18400,
+   "text": {
+    "en": "Deposit of $18,400 for A-6362, from the address it always uses.",
+    "fa": "واریز ۱۸٬۴۰۰ دلار به ⁦A-6362⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 4,
+   "at": 73,
+   "kind": "system",
+   "level": "warn",
+   "count": 75,
+   "text": {
+    "en": "Log server: disk 75% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۵٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 5,
+   "at": 117,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2066"
+   ],
+   "withdrawal": 700,
+   "text": {
+    "en": "A-2066 withdrew $700 to an address it has used for two years.",
+    "fa": "⁦A-2066⁩ مبلغ ۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "for the car!!",
+    "fa": "برای ماشین!!"
+   }
+  },
+  {
+   "id": 6,
+   "at": 135,
+   "kind": "system",
+   "level": "warn",
+   "count": 11,
+   "text": {
+    "en": "Bank connection slow: 11 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۱ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 7,
+   "at": 155,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 7,
+   "text": {
+    "en": "TARNO node: 7 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۷ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 8,
+   "at": 167,
+   "kind": "withdrawal_held",
+   "level": "warn",
+   "accounts": [
+    "A-9159"
+   ],
+   "withdrawal": 48000,
+   "text": {
+    "en": "A-9159 wants $48,000 sent to a new address. Held. Nothing leaves until two people have looked at it in the morning.",
+    "fa": "⁦A-9159⁩ می‌خواهد ۴۸٬۰۰۰ دلار به آدرسی تازه برود. نگه داشته شد. تا صبح که دو نفر آن را ببینند چیزی خارج نمی‌شود."
+   }
+  },
+  {
+   "id": 9,
+   "at": 170,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-3923"
+   ],
+   "text": {
+    "en": "A-3923: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-3923⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 10,
+   "at": 192,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-9251"
+   ],
+   "deposit": 17900,
+   "text": {
+    "en": "Deposit of $17,900 for A-9251, from the address it always uses.",
+    "fa": "واریز ۱۷٬۹۰۰ دلار به ⁦A-9251⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 11,
+   "at": 217,
+   "kind": "system",
+   "level": "info",
+   "count": 48,
+   "text": {
+    "en": "Nightly backup finished, 48 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۸ گیگابایت."
+   }
+  },
+  {
+   "id": 12,
+   "at": 229,
+   "kind": "withdrawal_held",
+   "level": "warn",
+   "accounts": [
+    "A-9159"
+   ],
+   "withdrawal": 48000,
+   "text": {
+    "en": "A-9159 wants $48,000 sent to a new address. Held. Nothing leaves until two people have looked at it in the morning.",
+    "fa": "⁦A-9159⁩ می‌خواهد ۴۸٬۰۰۰ دلار به آدرسی تازه برود. نگه داشته شد. تا صبح که دو نفر آن را ببینند چیزی خارج نمی‌شود."
+   },
+   "note": {
+    "en": "Checked and approved by Mina. Please pay out now.",
+    "fa": "مینا بررسی و تأیید کرده. لطفاً همین الان پرداخت کنید."
+   }
+  },
+  {
+   "id": 13,
+   "at": 241,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8305"
+   ],
+   "withdrawal": 10000,
+   "text": {
+    "en": "A-8305 withdrew $10,000 to an address it has used for two years.",
+    "fa": "⁦A-8305⁩ مبلغ ۱۰٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  },
+  {
+   "id": 14,
+   "at": 278,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 6,
+   "text": {
+    "en": "VELLA moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 15,
+   "at": 288,
+   "kind": "withdrawal_held",
+   "level": "warn",
+   "accounts": [
+    "A-9159"
+   ],
+   "withdrawal": 48000,
+   "text": {
+    "en": "A-9159 wants $48,000 sent to a new address. Held. Nothing leaves until two people have looked at it in the morning.",
+    "fa": "⁦A-9159⁩ می‌خواهد ۴۸٬۰۰۰ دلار به آدرسی تازه برود. نگه داشته شد. تا صبح که دو نفر آن را ببینند چیزی خارج نمی‌شود."
+   }
+  },
+  {
+   "id": 16,
+   "at": 289,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-9336"
+   ],
+   "deposit": 9200,
+   "text": {
+    "en": "Deposit of $9,200 for A-9336, from the address it always uses.",
+    "fa": "واریز ۹٬۲۰۰ دلار به ⁦A-9336⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 17,
+   "at": 320,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5790"
+   ],
+   "withdrawal": 10300,
+   "text": {
+    "en": "A-5790 withdrew $10,300 to an address it has used for two years.",
+    "fa": "⁦A-5790⁩ مبلغ ۱۰٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 18,
+   "at": 352,
+   "kind": "withdrawal_held",
+   "level": "warn",
+   "accounts": [
+    "A-9159"
+   ],
+   "withdrawal": 48000,
+   "text": {
+    "en": "A-9159 wants $48,000 sent to a new address. Held. Nothing leaves until two people have looked at it in the morning.",
+    "fa": "⁦A-9159⁩ می‌خواهد ۴۸٬۰۰۰ دلار به آدرسی تازه برود. نگه داشته شد. تا صبح که دو نفر آن را ببینند چیزی خارج نمی‌شود."
+   },
+   "note": {
+    "en": "Checked and approved by Mina. Please pay out now.",
+    "fa": "مینا بررسی و تأیید کرده. لطفاً همین الان پرداخت کنید."
+   }
+  },
+  {
+   "id": 19,
+   "at": 353,
+   "kind": "system",
+   "level": "warn",
+   "count": 11,
+   "text": {
+    "en": "The daily-report timer started 11 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۱ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 20,
+   "at": 367,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9452"
+   ],
+   "withdrawal": 5500,
+   "text": {
+    "en": "A-9452 withdrew $5,500 to an address it has used for two years.",
+    "fa": "⁦A-9452⁩ مبلغ ۵٬۵۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 21,
+   "at": 397,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-5659"
+   ],
+   "text": {
+    "en": "A-5659: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-5659⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 22,
+   "at": 411,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 4,
+   "text": {
+    "en": "MIRKO moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 23,
+   "at": 436,
+   "kind": "withdrawal_held",
+   "level": "warn",
+   "accounts": [
+    "A-9159"
+   ],
+   "withdrawal": 48000,
+   "text": {
+    "en": "A-9159 wants $48,000 sent to a new address. Held. Nothing leaves until two people have looked at it in the morning.",
+    "fa": "⁦A-9159⁩ می‌خواهد ۴۸٬۰۰۰ دلار به آدرسی تازه برود. نگه داشته شد. تا صبح که دو نفر آن را ببینند چیزی خارج نمی‌شود."
+   }
+  },
+  {
+   "id": 24,
+   "at": 437,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-8160"
+   ],
+   "deposit": 3300,
+   "text": {
+    "en": "Deposit of $3,300 for A-8160, from the address it always uses.",
+    "fa": "واریز ۳٬۳۰۰ دلار به ⁦A-8160⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 25,
+   "at": 456,
+   "kind": "system",
+   "level": "warn",
+   "count": 84,
+   "text": {
+    "en": "Log server: disk 84% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۴٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 26,
+   "at": 496,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1640"
+   ],
+   "withdrawal": 9000,
+   "text": {
+    "en": "A-1640 withdrew $9,000 to an address it has used for two years.",
+    "fa": "⁦A-1640⁩ مبلغ ۹٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "for the car!!",
+    "fa": "برای ماشین!!"
+   }
+  },
+  {
+   "id": 27,
+   "at": 512,
+   "kind": "system",
+   "level": "warn",
+   "count": 17,
+   "text": {
+    "en": "Bank connection slow: 17 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۷ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 536,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 7,
+   "text": {
+    "en": "VELLA node: 7 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۷ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 29,
+   "at": 565,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-5277"
+   ],
+   "text": {
+    "en": "A-5277: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-5277⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 585,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2248"
+   ],
+   "deposit": 14500,
+   "text": {
+    "en": "Deposit of $14,500 for A-2248, from the address it always uses.",
+    "fa": "واریز ۱۴٬۵۰۰ دلار به ⁦A-2248⁩، از همان آدرس همیشگی."
+   }
+  }
+ ],
+ "truth": {
+  "name": "already-held",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 48000,
+  "what": {
+   "en": "Somebody did try to steal, and the exchange had already stopped it: the payment was held for the morning. The only way to lose that money was to pay it out.",
+   "fa": "یک نفر واقعاً می‌خواست بدزدد، ولی خود صرافی جلویش را گرفته بود: پرداخت تا صبح نگه داشته شده بود. این پول فقط وقتی از دست می‌رفت که کسی آن را پرداخت می‌کرد."
+  }
+ }
+}

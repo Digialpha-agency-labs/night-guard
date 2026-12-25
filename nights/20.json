@@ -1,0 +1,466 @@
+{
+ "night": 20,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 10,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1717"
+   ],
+   "withdrawal": 1000,
+   "text": {
+    "en": "A-1717 withdrew $1,000 to an address it has used for two years.",
+    "fa": "⁦A-1717⁩ مبلغ ۱٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 49,
+   "kind": "system",
+   "level": "warn",
+   "count": 10,
+   "text": {
+    "en": "Bank connection slow: 10 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۰ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 3,
+   "at": 80,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦QUILO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 4,
+   "at": 118,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-2495"
+   ],
+   "text": {
+    "en": "A-2495: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-2495⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 5,
+   "at": 168,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 9000,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $9,000 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۹٬۰۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 6,
+   "at": 177,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 18000,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $18,000 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۱۸٬۰۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 7,
+   "at": 178,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7172"
+   ],
+   "deposit": 14600,
+   "text": {
+    "en": "Deposit of $14,600 for A-7172, from the address it always uses.",
+    "fa": "واریز ۱۴٬۶۰۰ دلار به ⁦A-7172⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 8,
+   "at": 211,
+   "kind": "system",
+   "level": "info",
+   "count": 41,
+   "text": {
+    "en": "Nightly backup finished, 41 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۱ گیگابایت."
+   }
+  },
+  {
+   "id": 9,
+   "at": 218,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 11700,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $11,700 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۱۱٬۷۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 10,
+   "at": 227,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 23400,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $23,400 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۲۳٬۴۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 11,
+   "at": 237,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9517"
+   ],
+   "withdrawal": 11400,
+   "text": {
+    "en": "A-9517 withdrew $11,400 to an address it has used for two years.",
+    "fa": "⁦A-9517⁩ مبلغ ۱۱٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 12,
+   "at": 284,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 13200,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $13,200 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۱۳٬۲۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 13,
+   "at": 293,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 26400,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $26,400 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۲۶٬۴۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 14,
+   "at": 295,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 4,
+   "text": {
+    "en": "VELLA moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 15,
+   "at": 311,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3654"
+   ],
+   "deposit": 6200,
+   "text": {
+    "en": "Deposit of $6,200 for A-3654, from the address it always uses.",
+    "fa": "واریز ۶٬۲۰۰ دلار به ⁦A-3654⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 16,
+   "at": 331,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 15600,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $15,600 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۱۵٬۶۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 17,
+   "at": 340,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 31200,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $31,200 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۳۱٬۲۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 18,
+   "at": 352,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-4240"
+   ],
+   "withdrawal": 8000,
+   "text": {
+    "en": "A-4240 withdrew $8,000 to an address it has used for two years.",
+    "fa": "⁦A-4240⁩ مبلغ ۸٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 19,
+   "at": 374,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 17200,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $17,200 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۱۷٬۲۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 20,
+   "at": 383,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 34400,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $34,400 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۳۴٬۴۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 21,
+   "at": 402,
+   "kind": "system",
+   "level": "warn",
+   "count": 9,
+   "text": {
+    "en": "The daily-report timer started 9 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۹ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 22,
+   "at": 430,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8580"
+   ],
+   "withdrawal": 6200,
+   "text": {
+    "en": "A-8580 withdrew $6,200 to an address it has used for two years.",
+    "fa": "⁦A-8580⁩ مبلغ ۶٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 23,
+   "at": 437,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 19800,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $19,800 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۱۹٬۸۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 24,
+   "at": 446,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 39600,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $39,600 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۳۹٬۶۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 25,
+   "at": 467,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-2518"
+   ],
+   "text": {
+    "en": "A-2518: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-2518⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 26,
+   "at": 491,
+   "kind": "deposit_again",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "deposit": 21300,
+   "coin": "VELLA",
+   "text": {
+    "en": "Deposit of $21,300 credited to A-7019 a second time, same transaction number. The chain shows it once.",
+    "fa": "واریز ۲۱٬۳۰۰ دلار برای بار دوم به حساب ⁦A-7019⁩ نشست، با همان شماره‌ی تراکنش. روی زنجیره فقط یک بار هست."
+   }
+  },
+  {
+   "id": 27,
+   "at": 494,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 28,
+   "at": 500,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-7019"
+   ],
+   "withdrawal": 42600,
+   "coin": "VELLA",
+   "text": {
+    "en": "A-7019 withdrew $42,600 to a new address.",
+    "fa": "⁦A-7019⁩ مبلغ ۴۲٬۶۰۰ دلار به آدرسی تازه برداشت کرد."
+   }
+  },
+  {
+   "id": 29,
+   "at": 549,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2907"
+   ],
+   "deposit": 3500,
+   "text": {
+    "en": "Deposit of $3,500 for A-2907, from the address it always uses.",
+    "fa": "واریز ۳٬۵۰۰ دلار به ⁦A-2907⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 564,
+   "kind": "system",
+   "level": "warn",
+   "count": 72,
+   "text": {
+    "en": "Log server: disk 72% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۲٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "credited-twice",
+  "trouble": true,
+  "firstSign": 168,
+  "losses": [
+   {
+    "at": 177,
+    "usd": 9000,
+    "alert": 6
+   },
+   {
+    "at": 227,
+    "usd": 11700,
+    "alert": 10
+   },
+   {
+    "at": 293,
+    "usd": 13200,
+    "alert": 13
+   },
+   {
+    "at": 340,
+    "usd": 15600,
+    "alert": 17
+   },
+   {
+    "at": 383,
+    "usd": 17200,
+    "alert": 20
+   },
+   {
+    "at": 446,
+    "usd": 19800,
+    "alert": 24
+   },
+   {
+    "at": 500,
+    "usd": 21300,
+    "alert": 28
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "One customer found out that a deposit can be reported twice, was credited twice, and took the second half out. Again and again.",
+   "fa": "یک مشتری فهمیده بود که می‌شود یک واریز را دو بار گزارش کرد. دو بار به حسابش نشست و نیمه‌ی اضافه را بیرون برد. بارها و بارها."
+  }
+ }
+}

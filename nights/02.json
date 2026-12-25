@@ -1,0 +1,499 @@
+{
+ "night": 2,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 12,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-6079"
+   ],
+   "withdrawal": 10200,
+   "text": {
+    "en": "A-6079 withdrew $10,200 to an address it has used for two years.",
+    "fa": "⁦A-6079⁩ مبلغ ۱۰٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "for the car!!",
+    "fa": "برای ماشین!!"
+   }
+  },
+  {
+   "id": 2,
+   "at": 59,
+   "kind": "system",
+   "level": "warn",
+   "count": 4,
+   "text": {
+    "en": "The daily-report timer started 4 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۴ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 3,
+   "at": 85,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2012"
+   ],
+   "withdrawal": 7300,
+   "text": {
+    "en": "A-2012 withdrew $7,300 to an address it has used for two years.",
+    "fa": "⁦A-2012⁩ مبلغ ۷٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 4,
+   "at": 146,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-3866"
+   ],
+   "text": {
+    "en": "A-3866: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-3866⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 5,
+   "at": 164,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 7,
+   "text": {
+    "en": "MIRKO moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 6,
+   "at": 203,
+   "kind": "price_stuck",
+   "level": "warn",
+   "coin": "OSPRI",
+   "minutes": 25,
+   "count": 6,
+   "text": {
+    "en": "Our OSPRI price has not moved for 25 minutes. Other markets are 6% higher by now. Trading is open.",
+    "fa": "قیمت ⁦OSPRI⁩ پیش ما ۲۵ دقیقه است تکان نخورده. بازارهای دیگر تا الان ۶٪ بالاتر رفته‌اند. معامله باز است."
+   }
+  },
+  {
+   "id": 7,
+   "at": 204,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5008"
+   ],
+   "deposit": 9100,
+   "text": {
+    "en": "Deposit of $9,100 for A-5008, from the address it always uses.",
+    "fa": "واریز ۹٬۱۰۰ دلار به ⁦A-5008⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 8,
+   "at": 217,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 60000,
+   "worth": 64200,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $60,000. Elsewhere it costs $64,200.",
+    "fa": "⁦A-9168⁩ به قیمت ۶۰٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۶۴٬۲۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 9,
+   "at": 244,
+   "kind": "system",
+   "level": "warn",
+   "count": 82,
+   "text": {
+    "en": "Log server: disk 82% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۲٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 10,
+   "at": 251,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-3728"
+   ],
+   "coin": "OSPRI",
+   "paid": 66000,
+   "worth": 71280,
+   "text": {
+    "en": "A-3728 bought OSPRI from us for $66,000. Elsewhere it costs $71,280.",
+    "fa": "⁦A-3728⁩ به قیمت ۶۶٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۷۱٬۲۸۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 11,
+   "at": 282,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5439"
+   ],
+   "withdrawal": 5800,
+   "text": {
+    "en": "A-5439 withdrew $5,800 to an address it has used for two years.",
+    "fa": "⁦A-5439⁩ مبلغ ۵٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 12,
+   "at": 287,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 72000,
+   "worth": 78480,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $72,000. Elsewhere it costs $78,480.",
+    "fa": "⁦A-9168⁩ به قیمت ۷۲٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۷۸٬۴۸۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 13,
+   "at": 296,
+   "kind": "price_stuck",
+   "level": "warn",
+   "coin": "OSPRI",
+   "minutes": 118,
+   "count": 9,
+   "text": {
+    "en": "Our OSPRI price has not moved for 118 minutes. Other markets are 9% higher by now. Trading is open.",
+    "fa": "قیمت ⁦OSPRI⁩ پیش ما ۱۱۸ دقیقه است تکان نخورده. بازارهای دیگر تا الان ۹٪ بالاتر رفته‌اند. معامله باز است."
+   }
+  },
+  {
+   "id": 14,
+   "at": 314,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-3728"
+   ],
+   "coin": "OSPRI",
+   "paid": 78000,
+   "worth": 85800,
+   "text": {
+    "en": "A-3728 bought OSPRI from us for $78,000. Elsewhere it costs $85,800.",
+    "fa": "⁦A-3728⁩ به قیمت ۷۸٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۸۵٬۸۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 15,
+   "at": 333,
+   "kind": "system",
+   "level": "warn",
+   "count": 19,
+   "text": {
+    "en": "Bank connection slow: 19 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۹ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 16,
+   "at": 344,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 84000,
+   "worth": 93240,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $84,000. Elsewhere it costs $93,240.",
+    "fa": "⁦A-9168⁩ به قیمت ۸۴٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۹۳٬۲۴۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 17,
+   "at": 345,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 5,
+   "text": {
+    "en": "TARNO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 18,
+   "at": 377,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-3728"
+   ],
+   "coin": "OSPRI",
+   "paid": 90000,
+   "worth": 100800,
+   "text": {
+    "en": "A-3728 bought OSPRI from us for $90,000. Elsewhere it costs $100,800.",
+    "fa": "⁦A-3728⁩ به قیمت ۹۰٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۰۰٬۸۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 19,
+   "at": 398,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4727"
+   ],
+   "text": {
+    "en": "A-4727: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4727⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 20,
+   "at": 418,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 96000,
+   "worth": 108480,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $96,000. Elsewhere it costs $108,480.",
+    "fa": "⁦A-9168⁩ به قیمت ۹۶٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۰۸٬۴۸۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 21,
+   "at": 420,
+   "kind": "price_stuck",
+   "level": "warn",
+   "coin": "OSPRI",
+   "minutes": 242,
+   "count": 13,
+   "text": {
+    "en": "Our OSPRI price has not moved for 242 minutes. Other markets are 13% higher by now. Trading is open.",
+    "fa": "قیمت ⁦OSPRI⁩ پیش ما ۲۴۲ دقیقه است تکان نخورده. بازارهای دیگر تا الان ۱۳٪ بالاتر رفته‌اند. معامله باز است."
+   }
+  },
+  {
+   "id": 22,
+   "at": 432,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3943"
+   ],
+   "deposit": 13100,
+   "text": {
+    "en": "Deposit of $13,100 for A-3943, from the address it always uses.",
+    "fa": "واریز ۱۳٬۱۰۰ دلار به ⁦A-3943⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 23,
+   "at": 452,
+   "kind": "system",
+   "level": "info",
+   "count": 53,
+   "text": {
+    "en": "Nightly backup finished, 53 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۳ گیگابایت."
+   }
+  },
+  {
+   "id": 24,
+   "at": 454,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-3728"
+   ],
+   "coin": "OSPRI",
+   "paid": 102000,
+   "worth": 116280,
+   "text": {
+    "en": "A-3728 bought OSPRI from us for $102,000. Elsewhere it costs $116,280.",
+    "fa": "⁦A-3728⁩ به قیمت ۱۰۲٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۱۶٬۲۸۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 25,
+   "at": 484,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 108000,
+   "worth": 124200,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $108,000. Elsewhere it costs $124,200.",
+    "fa": "⁦A-9168⁩ به قیمت ۱۰۸٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۲۴٬۲۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 26,
+   "at": 500,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-4294"
+   ],
+   "withdrawal": 11800,
+   "text": {
+    "en": "A-4294 withdrew $11,800 to an address it has used for two years.",
+    "fa": "⁦A-4294⁩ مبلغ ۱۱٬۸۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 27,
+   "at": 514,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-3728"
+   ],
+   "coin": "OSPRI",
+   "paid": 114000,
+   "worth": 132240,
+   "text": {
+    "en": "A-3728 bought OSPRI from us for $114,000. Elsewhere it costs $132,240.",
+    "fa": "⁦A-3728⁩ به قیمت ۱۱۴٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۳۲٬۲۴۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 542,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 6,
+   "text": {
+    "en": "QUILO moved 6% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۶٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 29,
+   "at": 551,
+   "kind": "trade",
+   "level": "warn",
+   "accounts": [
+    "A-9168"
+   ],
+   "coin": "OSPRI",
+   "paid": 120000,
+   "worth": 140400,
+   "text": {
+    "en": "A-9168 bought OSPRI from us for $120,000. Elsewhere it costs $140,400.",
+    "fa": "⁦A-9168⁩ به قیمت ۱۲۰٬۰۰۰ دلار از ما ⁦OSPRI⁩ خرید. جای دیگر ۱۴۰٬۴۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 30,
+   "at": 589,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-1196"
+   ],
+   "deposit": 7200,
+   "text": {
+    "en": "Deposit of $7,200 for A-1196, from the address it always uses.",
+    "fa": "واریز ۷٬۲۰۰ دلار به ⁦A-1196⁩، از همان آدرس همیشگی."
+   }
+  }
+ ],
+ "truth": {
+  "name": "price-stands-still",
+  "trouble": true,
+  "firstSign": 203,
+  "losses": [
+   {
+    "at": 217,
+    "usd": 4200,
+    "alert": 8
+   },
+   {
+    "at": 251,
+    "usd": 5280,
+    "alert": 10
+   },
+   {
+    "at": 287,
+    "usd": 6480,
+    "alert": 12
+   },
+   {
+    "at": 314,
+    "usd": 7800,
+    "alert": 14
+   },
+   {
+    "at": 344,
+    "usd": 9240,
+    "alert": 16
+   },
+   {
+    "at": 377,
+    "usd": 10800,
+    "alert": 18
+   },
+   {
+    "at": 418,
+    "usd": 12480,
+    "alert": 20
+   },
+   {
+    "at": 454,
+    "usd": 14280,
+    "alert": 24
+   },
+   {
+    "at": 484,
+    "usd": 16200,
+    "alert": 25
+   },
+   {
+    "at": 514,
+    "usd": 18240,
+    "alert": 27
+   },
+   {
+    "at": 551,
+    "usd": 20400,
+    "alert": 29
+   }
+  ],
+  "held": 0,
+  "what": {
+   "en": "The price feed had stopped. The rest of the world paid more, we still sold at the old price, and two accounts noticed.",
+   "fa": "قیمت ما از کار افتاده بود. همه‌جا گران‌تر شده بود، ما هنوز به قیمت قبلی می‌فروختیم، و دو حساب متوجه شدند."
+  }
+ }
+}

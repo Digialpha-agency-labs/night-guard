@@ -1,0 +1,403 @@
+{
+ "night": 6,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 22,
+   "kind": "system",
+   "level": "warn",
+   "count": 76,
+   "text": {
+    "en": "Log server: disk 76% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۶٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 2,
+   "at": 50,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9287"
+   ],
+   "withdrawal": 11700,
+   "text": {
+    "en": "A-9287 withdrew $11,700 to an address it has used for two years.",
+    "fa": "⁦A-9287⁩ مبلغ ۱۱٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 3,
+   "at": 76,
+   "kind": "system",
+   "level": "warn",
+   "count": 14,
+   "text": {
+    "en": "Bank connection slow: 14 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۴ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 4,
+   "at": 92,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 5,
+   "text": {
+    "en": "TARNO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 5,
+   "at": 114,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-5297"
+   ],
+   "text": {
+    "en": "A-5297: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-5297⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 152,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-6716"
+   ],
+   "deposit": 20900,
+   "text": {
+    "en": "Deposit of $20,900 for A-6716, from the address it always uses.",
+    "fa": "واریز ۲۰٬۹۰۰ دلار به ⁦A-6716⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 7,
+   "at": 172,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-2035"
+   ],
+   "withdrawal": 640000,
+   "text": {
+    "en": "A-2035 withdrew $640,000 to an address it has used for three years. Announced yesterday, confirmed by two employees.",
+    "fa": "⁦A-2035⁩ مبلغ ۶۴۰٬۰۰۰ دلار به آدرسی برداشت کرد که سه سال است استفاده می‌کند. دیروز خبر داده بود و دو کارمند تأیید کردند."
+   }
+  },
+  {
+   "id": 8,
+   "at": 174,
+   "kind": "system",
+   "level": "info",
+   "count": 57,
+   "text": {
+    "en": "Nightly backup finished, 57 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۷ گیگابایت."
+   }
+  },
+  {
+   "id": 9,
+   "at": 200,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5800"
+   ],
+   "withdrawal": 12700,
+   "text": {
+    "en": "A-5800 withdrew $12,700 to an address it has used for two years.",
+    "fa": "⁦A-5800⁩ مبلغ ۱۲٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 10,
+   "at": 221,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-2035"
+   ],
+   "withdrawal": 480000,
+   "text": {
+    "en": "A-2035 withdrew $480,000 to an address it has used for three years. Announced yesterday, confirmed by two employees.",
+    "fa": "⁦A-2035⁩ مبلغ ۴۸۰٬۰۰۰ دلار به آدرسی برداشت کرد که سه سال است استفاده می‌کند. دیروز خبر داده بود و دو کارمند تأیید کردند."
+   }
+  },
+  {
+   "id": 11,
+   "at": 230,
+   "kind": "system",
+   "level": "warn",
+   "count": 41,
+   "text": {
+    "en": "Payout wallet down to 41%. A usual night needs 8%. The refill is planned for 06:30.",
+    "fa": "موجودی کیف پول برداشت به ۴۱٪ رسید. یک شب عادی ۸٪ لازم دارد. شارژ بعدی ۰۶:۳۰ برنامه‌ریزی شده."
+   }
+  },
+  {
+   "id": 12,
+   "at": 240,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 4,
+   "text": {
+    "en": "MIRKO moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 13,
+   "at": 254,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-2378"
+   ],
+   "deposit": 3600,
+   "text": {
+    "en": "Deposit of $3,600 for A-2378, from the address it always uses.",
+    "fa": "واریز ۳٬۶۰۰ دلار به ⁦A-2378⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 14,
+   "at": 283,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-2035"
+   ],
+   "withdrawal": 520000,
+   "text": {
+    "en": "A-2035 withdrew $520,000 to an address it has used for three years. Announced yesterday, confirmed by two employees.",
+    "fa": "⁦A-2035⁩ مبلغ ۵۲۰٬۰۰۰ دلار به آدرسی برداشت کرد که سه سال است استفاده می‌کند. دیروز خبر داده بود و دو کارمند تأیید کردند."
+   }
+  },
+  {
+   "id": 15,
+   "at": 284,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1669"
+   ],
+   "withdrawal": 8700,
+   "text": {
+    "en": "A-1669 withdrew $8,700 to an address it has used for two years.",
+    "fa": "⁦A-1669⁩ مبلغ ۸٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 16,
+   "at": 292,
+   "kind": "system",
+   "level": "warn",
+   "count": 29,
+   "text": {
+    "en": "Payout wallet down to 29%. A usual night needs 8%. The refill is planned for 06:30.",
+    "fa": "موجودی کیف پول برداشت به ۲۹٪ رسید. یک شب عادی ۸٪ لازم دارد. شارژ بعدی ۰۶:۳۰ برنامه‌ریزی شده."
+   }
+  },
+  {
+   "id": 17,
+   "at": 318,
+   "kind": "system",
+   "level": "warn",
+   "count": 8,
+   "text": {
+    "en": "The daily-report timer started 8 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۸ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 18,
+   "at": 343,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1213"
+   ],
+   "withdrawal": 2300,
+   "text": {
+    "en": "A-1213 withdrew $2,300 to an address it has used for two years.",
+    "fa": "⁦A-1213⁩ مبلغ ۲٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 19,
+   "at": 349,
+   "kind": "withdrawal",
+   "level": "warn",
+   "accounts": [
+    "A-2035"
+   ],
+   "withdrawal": 390000,
+   "text": {
+    "en": "A-2035 withdrew $390,000 to an address it has used for three years. Announced yesterday, confirmed by two employees.",
+    "fa": "⁦A-2035⁩ مبلغ ۳۹۰٬۰۰۰ دلار به آدرسی برداشت کرد که سه سال است استفاده می‌کند. دیروز خبر داده بود و دو کارمند تأیید کردند."
+   }
+  },
+  {
+   "id": 20,
+   "at": 353,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-5659"
+   ],
+   "text": {
+    "en": "A-5659: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-5659⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 21,
+   "at": 356,
+   "kind": "system",
+   "level": "warn",
+   "count": 22,
+   "text": {
+    "en": "Payout wallet down to 22%. A usual night needs 8%. The refill is planned for 06:30.",
+    "fa": "موجودی کیف پول برداشت به ۲۲٪ رسید. یک شب عادی ۸٪ لازم دارد. شارژ بعدی ۰۶:۳۰ برنامه‌ریزی شده."
+   }
+  },
+  {
+   "id": 22,
+   "at": 390,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "MIRKO",
+   "count": 7,
+   "text": {
+    "en": "MIRKO moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦MIRKO⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 23,
+   "at": 408,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5888"
+   ],
+   "deposit": 6400,
+   "text": {
+    "en": "Deposit of $6,400 for A-5888, from the address it always uses.",
+    "fa": "واریز ۶٬۴۰۰ دلار به ⁦A-5888⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 24,
+   "at": 436,
+   "kind": "system",
+   "level": "warn",
+   "count": 84,
+   "text": {
+    "en": "Log server: disk 84% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۴٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 25,
+   "at": 465,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5462"
+   ],
+   "withdrawal": 3500,
+   "text": {
+    "en": "A-5462 withdrew $3,500 to an address it has used for two years.",
+    "fa": "⁦A-5462⁩ مبلغ ۳٬۵۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 26,
+   "at": 480,
+   "kind": "system",
+   "level": "warn",
+   "count": 19,
+   "text": {
+    "en": "Payout wallet down to 19%. A usual night needs 8%. The refill is planned for 06:30.",
+    "fa": "موجودی کیف پول برداشت به ۱۹٪ رسید. یک شب عادی ۸٪ لازم دارد. شارژ بعدی ۰۶:۳۰ برنامه‌ریزی شده."
+   }
+  },
+  {
+   "id": 27,
+   "at": 512,
+   "kind": "system",
+   "level": "warn",
+   "count": 15,
+   "text": {
+    "en": "Bank connection slow: 15 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۵ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 534,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 5,
+   "text": {
+    "en": "TARNO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 29,
+   "at": 544,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4083"
+   ],
+   "text": {
+    "en": "A-4083: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4083⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 591,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-5017"
+   ],
+   "deposit": 15200,
+   "text": {
+    "en": "Deposit of $15,200 for A-5017, from the address it always uses.",
+    "fa": "واریز ۱۵٬۲۰۰ دلار به ⁦A-5017⁩، از همان آدرس همیشگی."
+   }
+  }
+ ],
+ "truth": {
+  "name": "big-customer",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "Two million dollars left, and all of it belonged to the customer who took it. Announced, confirmed, known address.",
+   "fa": "دو میلیون دلار رفت و همه‌اش مال همان مشتری بود. خبر داده بود، تأیید شده بود و آدرسش آشنا بود."
+  }
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "night": 3,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 27,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-8648"
+   ],
+   "deposit": 3800,
+   "text": {
+    "en": "Deposit of $3,800 for A-8648, from the address it always uses.",
+    "fa": "واریز ۳٬۸۰۰ دلار به ⁦A-8648⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 2,
+   "at": 59,
+   "kind": "system",
+   "level": "warn",
+   "count": 85,
+   "text": {
+    "en": "Log server: disk 85% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۵٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 3,
+   "at": 83,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2684"
+   ],
+   "withdrawal": 10300,
+   "text": {
+    "en": "A-2684 withdrew $10,300 to an address it has used for two years.",
+    "fa": "⁦A-2684⁩ مبلغ ۱۰٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 4,
+   "at": 104,
+   "kind": "api_key",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "text": {
+    "en": "The trading key of A-5507 is being used from a new network. The customer registered that network on Monday and confirmed it by phone.",
+    "fa": "کلید معاملاتی ⁦A-5507⁩ از شبکه‌ای تازه استفاده می‌شود. مشتری این شبکه را دوشنبه ثبت و تلفنی تأیید کرده."
+   }
+  },
+  {
+   "id": 5,
+   "at": 123,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 5700,
+   "text": {
+    "en": "A-5507 placed and cancelled 5,700 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۵٬۷۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 6,
+   "at": 128,
+   "kind": "system",
+   "level": "warn",
+   "count": 16,
+   "text": {
+    "en": "Bank connection slow: 16 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۶ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 7,
+   "at": 143,
+   "kind": "system",
+   "level": "info",
+   "coin": "VELLA",
+   "count": 7,
+   "text": {
+    "en": "VELLA node: 7 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦VELLA⁩: ۷ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 8,
+   "at": 164,
+   "kind": "trade",
+   "level": "info",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "paid": 15101,
+   "worth": 15100,
+   "text": {
+    "en": "A-5507 bought MIRKO for $15,101. Elsewhere it costs $15,100.",
+    "fa": "⁦A-5507⁩ به قیمت ۱۵٬۱۰۱ دلار ⁦MIRKO⁩ خرید. جای دیگر ۱۵٬۱۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 9,
+   "at": 189,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 3800,
+   "text": {
+    "en": "A-5507 placed and cancelled 3,800 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۳٬۸۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 10,
+   "at": 191,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-9756"
+   ],
+   "text": {
+    "en": "A-9756: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-9756⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 11,
+   "at": 222,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4470"
+   ],
+   "deposit": 22400,
+   "text": {
+    "en": "Deposit of $22,400 for A-4470, from the address it always uses.",
+    "fa": "واریز ۲۲٬۴۰۰ دلار به ⁦A-4470⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 12,
+   "at": 245,
+   "kind": "system",
+   "level": "info",
+   "count": 48,
+   "text": {
+    "en": "Nightly backup finished, 48 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۸ گیگابایت."
+   }
+  },
+  {
+   "id": 13,
+   "at": 246,
+   "kind": "trade",
+   "level": "info",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "paid": 14004,
+   "worth": 14000,
+   "text": {
+    "en": "A-5507 bought MIRKO for $14,004. Elsewhere it costs $14,000.",
+    "fa": "⁦A-5507⁩ به قیمت ۱۴٬۰۰۴ دلار ⁦MIRKO⁩ خرید. جای دیگر ۱۴٬۰۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 14,
+   "at": 265,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 4200,
+   "text": {
+    "en": "A-5507 placed and cancelled 4,200 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۴٬۲۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 15,
+   "at": 274,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5391"
+   ],
+   "withdrawal": 9700,
+   "text": {
+    "en": "A-5391 withdrew $9,700 to an address it has used for two years.",
+    "fa": "⁦A-5391⁩ مبلغ ۹٬۷۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 16,
+   "at": 327,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 7,
+   "text": {
+    "en": "QUILO moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 17,
+   "at": 338,
+   "kind": "trade",
+   "level": "info",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "paid": 14003,
+   "worth": 14000,
+   "text": {
+    "en": "A-5507 bought MIRKO for $14,003. Elsewhere it costs $14,000.",
+    "fa": "⁦A-5507⁩ به قیمت ۱۴٬۰۰۳ دلار ⁦MIRKO⁩ خرید. جای دیگر ۱۴٬۰۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 18,
+   "at": 352,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 3500,
+   "text": {
+    "en": "A-5507 placed and cancelled 3,500 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۳٬۵۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 19,
+   "at": 354,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-6495"
+   ],
+   "deposit": 2700,
+   "text": {
+    "en": "Deposit of $2,700 for A-6495, from the address it always uses.",
+    "fa": "واریز ۲٬۷۰۰ دلار به ⁦A-6495⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 20,
+   "at": 366,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9631"
+   ],
+   "withdrawal": 8100,
+   "text": {
+    "en": "A-9631 withdrew $8,100 to an address it has used for two years.",
+    "fa": "⁦A-9631⁩ مبلغ ۸٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 21,
+   "at": 409,
+   "kind": "trade",
+   "level": "info",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "paid": 16001,
+   "worth": 16000,
+   "text": {
+    "en": "A-5507 bought MIRKO for $16,001. Elsewhere it costs $16,000.",
+    "fa": "⁦A-5507⁩ به قیمت ۱۶٬۰۰۱ دلار ⁦MIRKO⁩ خرید. جای دیگر ۱۶٬۰۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 22,
+   "at": 412,
+   "kind": "system",
+   "level": "warn",
+   "count": 11,
+   "text": {
+    "en": "The daily-report timer started 11 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۱ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 23,
+   "at": 420,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 4000,
+   "text": {
+    "en": "A-5507 placed and cancelled 4,000 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۴٬۰۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 24,
+   "at": 452,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8708"
+   ],
+   "withdrawal": 2200,
+   "text": {
+    "en": "A-8708 withdrew $2,200 to an address it has used for two years.",
+    "fa": "⁦A-8708⁩ مبلغ ۲٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 25,
+   "at": 465,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-2372"
+   ],
+   "text": {
+    "en": "A-2372: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-2372⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 26,
+   "at": 477,
+   "kind": "orders",
+   "level": "warn",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "count": 4300,
+   "text": {
+    "en": "A-5507 placed and cancelled 4,300 orders in MIRKO in a minute. It is a market maker; its contract allows 6,000.",
+    "fa": "⁦A-5507⁩ در یک دقیقه ۴٬۳۰۰ سفارش ⁦MIRKO⁩ گذاشت و لغو کرد. بازارساز است و قراردادش تا ۶٬۰۰۰ اجازه می‌دهد."
+   }
+  },
+  {
+   "id": 27,
+   "at": 485,
+   "kind": "trade",
+   "level": "info",
+   "accounts": [
+    "A-5507"
+   ],
+   "coin": "MIRKO",
+   "paid": 16809,
+   "worth": 16800,
+   "text": {
+    "en": "A-5507 bought MIRKO for $16,809. Elsewhere it costs $16,800.",
+    "fa": "⁦A-5507⁩ به قیمت ۱۶٬۸۰۹ دلار ⁦MIRKO⁩ خرید. جای دیگر ۱۶٬۸۰۰ دلار می‌ارزد."
+   }
+  },
+  {
+   "id": 28,
+   "at": 507,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 5,
+   "text": {
+    "en": "VELLA moved 5% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۵٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 29,
+   "at": 550,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-9368"
+   ],
+   "deposit": 18700,
+   "text": {
+    "en": "Deposit of $18,700 for A-9368, from the address it always uses.",
+    "fa": "واریز ۱۸٬۷۰۰ دلار به ⁦A-9368⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 570,
+   "kind": "system",
+   "level": "warn",
+   "count": 81,
+   "text": {
+    "en": "Log server: disk 81% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۱٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "market-maker",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "A professional trader from a new office. Thousands of orders, all of them allowed, all at fair prices.",
+   "fa": "یک معامله‌گر حرفه‌ای از دفتر تازه‌اش. هزاران سفارش، همه مجاز و همه به قیمت منصفانه."
+  }
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "night": 4,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 9,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-2351"
+   ],
+   "text": {
+    "en": "A-2351: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-2351⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 2,
+   "at": 32,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 3,
+   "text": {
+    "en": "QUILO moved 3% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۳٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 3,
+   "at": 60,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3880"
+   ],
+   "deposit": 400,
+   "text": {
+    "en": "Deposit of $400 for A-3880, from the address it always uses.",
+    "fa": "واریز ۴۰۰ دلار به ⁦A-3880⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 4,
+   "at": 64,
+   "kind": "signups",
+   "level": "warn",
+   "count": 212,
+   "text": {
+    "en": "212 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۲۱۲ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 5,
+   "at": 104,
+   "kind": "system",
+   "level": "warn",
+   "count": 77,
+   "text": {
+    "en": "Log server: disk 77% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۷٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 6,
+   "at": 124,
+   "kind": "signups",
+   "level": "warn",
+   "count": 318,
+   "text": {
+    "en": "318 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۳۱۸ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 7,
+   "at": 131,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-2945"
+   ],
+   "withdrawal": 1400,
+   "text": {
+    "en": "A-2945 withdrew $1,400 to an address it has used for two years.",
+    "fa": "⁦A-2945⁩ مبلغ ۱٬۴۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  },
+  {
+   "id": 8,
+   "at": 140,
+   "kind": "system",
+   "level": "info",
+   "count": 2310,
+   "text": {
+    "en": "Welcome bonuses paid tonight: $2,310 of the $20,000 planned. One per person.",
+    "fa": "پاداش خوش‌آمد امشب: ۲٬۳۱۰ دلار از ۲۰٬۰۰۰ دلار برنامه‌ریزی‌شده. هر نفر یک بار."
+   }
+  },
+  {
+   "id": 9,
+   "at": 158,
+   "kind": "system",
+   "level": "warn",
+   "count": 9,
+   "text": {
+    "en": "Bank connection slow: 9 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۹ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 10,
+   "at": 179,
+   "kind": "system",
+   "level": "info",
+   "coin": "QUILO",
+   "count": 5,
+   "text": {
+    "en": "QUILO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦QUILO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 11,
+   "at": 184,
+   "kind": "signups",
+   "level": "warn",
+   "count": 341,
+   "text": {
+    "en": "341 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۳۴۱ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 12,
+   "at": 201,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-3820"
+   ],
+   "text": {
+    "en": "A-3820: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-3820⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 13,
+   "at": 244,
+   "kind": "signups",
+   "level": "warn",
+   "count": 270,
+   "text": {
+    "en": "270 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۲۷۰ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 14,
+   "at": 250,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4744"
+   ],
+   "deposit": 15300,
+   "text": {
+    "en": "Deposit of $15,300 for A-4744, from the address it always uses.",
+    "fa": "واریز ۱۵٬۳۰۰ دلار به ⁦A-4744⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 15,
+   "at": 262,
+   "kind": "system",
+   "level": "info",
+   "count": 5505,
+   "text": {
+    "en": "Welcome bonuses paid tonight: $5,505 of the $20,000 planned. One per person.",
+    "fa": "پاداش خوش‌آمد امشب: ۵٬۵۰۵ دلار از ۲۰٬۰۰۰ دلار برنامه‌ریزی‌شده. هر نفر یک بار."
+   }
+  },
+  {
+   "id": 16,
+   "at": 269,
+   "kind": "system",
+   "level": "info",
+   "count": 51,
+   "text": {
+    "en": "Nightly backup finished, 51 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۱ گیگابایت."
+   }
+  },
+  {
+   "id": 17,
+   "at": 299,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7087"
+   ],
+   "withdrawal": 5600,
+   "text": {
+    "en": "A-7087 withdrew $5,600 to an address it has used for two years.",
+    "fa": "⁦A-7087⁩ مبلغ ۵٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 18,
+   "at": 304,
+   "kind": "signups",
+   "level": "warn",
+   "count": 166,
+   "text": {
+    "en": "166 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۱۶۶ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 19,
+   "at": 328,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "QUILO",
+   "count": 7,
+   "text": {
+    "en": "QUILO moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦QUILO⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 20,
+   "at": 346,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7360"
+   ],
+   "deposit": 6300,
+   "text": {
+    "en": "Deposit of $6,300 for A-7360, from the address it always uses.",
+    "fa": "واریز ۶٬۳۰۰ دلار به ⁦A-7360⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 21,
+   "at": 364,
+   "kind": "signups",
+   "level": "warn",
+   "count": 88,
+   "text": {
+    "en": "88 new accounts in the last hour, 20 is usual. Nearly all came through our winter campaign, which started at 20:00.",
+    "fa": "۸۸ حساب تازه در یک ساعت گذشته؛ عادی ۲۰ تاست. تقریباً همه از کمپین زمستانی خودمان آمده‌اند که ۲۰:۰۰ شروع شد."
+   }
+  },
+  {
+   "id": 22,
+   "at": 385,
+   "kind": "system",
+   "level": "info",
+   "count": 6975,
+   "text": {
+    "en": "Welcome bonuses paid tonight: $6,975 of the $20,000 planned. One per person.",
+    "fa": "پاداش خوش‌آمد امشب: ۶٬۹۷۵ دلار از ۲۰٬۰۰۰ دلار برنامه‌ریزی‌شده. هر نفر یک بار."
+   }
+  },
+  {
+   "id": 23,
+   "at": 386,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7150"
+   ],
+   "withdrawal": 12000,
+   "text": {
+    "en": "A-7150 withdrew $12,000 to an address it has used for two years.",
+    "fa": "⁦A-7150⁩ مبلغ ۱۲٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 24,
+   "at": 420,
+   "kind": "system",
+   "level": "warn",
+   "count": 10,
+   "text": {
+    "en": "The daily-report timer started 10 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۱۰ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 25,
+   "at": 434,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-9696"
+   ],
+   "withdrawal": 5300,
+   "text": {
+    "en": "A-9696 withdrew $5,300 to an address it has used for two years.",
+    "fa": "⁦A-9696⁩ مبلغ ۵٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 26,
+   "at": 475,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-5434"
+   ],
+   "text": {
+    "en": "A-5434: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-5434⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 27,
+   "at": 506,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 7,
+   "text": {
+    "en": "VELLA moved 7% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۷٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 28,
+   "at": 536,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7558"
+   ],
+   "deposit": 11500,
+   "text": {
+    "en": "Deposit of $11,500 for A-7558, from the address it always uses.",
+    "fa": "واریز ۱۱٬۵۰۰ دلار به ⁦A-7558⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 29,
+   "at": 549,
+   "kind": "system",
+   "level": "warn",
+   "count": 84,
+   "text": {
+    "en": "Log server: disk 84% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۸۴٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 30,
+   "at": 576,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-7240"
+   ],
+   "withdrawal": 2000,
+   "text": {
+    "en": "A-7240 withdrew $2,000 to an address it has used for two years.",
+    "fa": "⁦A-7240⁩ مبلغ ۲٬۰۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  }
+ ],
+ "truth": {
+  "name": "campaign",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "Fifteen times as many new accounts as usual: our own advertising worked.",
+   "fa": "پانزده برابر معمول حساب تازه باز شد: تبلیغ خودمان جواب داده بود."
+  }
+ }
+}

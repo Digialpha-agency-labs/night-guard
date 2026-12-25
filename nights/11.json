@@ -1,0 +1,410 @@
+{
+ "night": 11,
+ "alerts": [
+  {
+   "id": 1,
+   "at": 15,
+   "kind": "system",
+   "level": "warn",
+   "count": 15,
+   "text": {
+    "en": "Bank connection slow: 15 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۵ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 2,
+   "at": 54,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 6,
+   "text": {
+    "en": "TARNO node: 6 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۶ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 3,
+   "at": 59,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-6217"
+   ],
+   "text": {
+    "en": "A-6217: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-6217⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 4,
+   "at": 61,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 12,
+   "signed": 12,
+   "text": {
+    "en": "TARNO payouts, last half hour: 12 ordered, 12 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۲ سفارش، ۱۲ امضا."
+   }
+  },
+  {
+   "id": 5,
+   "at": 104,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-3100"
+   ],
+   "deposit": 8900,
+   "text": {
+    "en": "Deposit of $8,900 for A-3100, from the address it always uses.",
+    "fa": "واریز ۸٬۹۰۰ دلار به ⁦A-3100⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 6,
+   "at": 121,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 12,
+   "signed": 12,
+   "text": {
+    "en": "TARNO payouts, last half hour: 12 ordered, 12 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۲ سفارش، ۱۲ امضا."
+   }
+  },
+  {
+   "id": 7,
+   "at": 140,
+   "kind": "system",
+   "level": "info",
+   "count": 47,
+   "text": {
+    "en": "Nightly backup finished, 47 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۴۷ گیگابایت."
+   }
+  },
+  {
+   "id": 8,
+   "at": 156,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-8475"
+   ],
+   "withdrawal": 7200,
+   "text": {
+    "en": "A-8475 withdrew $7,200 to an address it has used for two years.",
+    "fa": "⁦A-8475⁩ مبلغ ۷٬۲۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  },
+  {
+   "id": 9,
+   "at": 176,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 4,
+   "text": {
+    "en": "VELLA moved 4% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۴٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 10,
+   "at": 211,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 14,
+   "signed": 17,
+   "text": {
+    "en": "TARNO payouts, last half hour: 14 ordered, 17 signed. The rest are the same payouts with a higher fee; the chain takes only one of each. Paid: 14.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۴ سفارش، ۱۷ امضا. بقیه همان برداشت‌ها با کارمزد بالاترند؛ زنجیره از هر کدام فقط یکی را می‌پذیرد. پرداخت‌شده: ۱۴."
+   }
+  },
+  {
+   "id": 11,
+   "at": 224,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-6981"
+   ],
+   "deposit": 2800,
+   "text": {
+    "en": "Deposit of $2,800 for A-6981, from the address it always uses.",
+    "fa": "واریز ۲٬۸۰۰ دلار به ⁦A-6981⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 12,
+   "at": 241,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 18,
+   "signed": 19,
+   "text": {
+    "en": "TARNO payouts, last half hour: 18 ordered, 19 signed. The rest are the same payouts with a higher fee; the chain takes only one of each. Paid: 18.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۸ سفارش، ۱۹ امضا. بقیه همان برداشت‌ها با کارمزد بالاترند؛ زنجیره از هر کدام فقط یکی را می‌پذیرد. پرداخت‌شده: ۱۸."
+   }
+  },
+  {
+   "id": 13,
+   "at": 244,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-5519"
+   ],
+   "withdrawal": 5600,
+   "text": {
+    "en": "A-5519 withdrew $5,600 to an address it has used for two years.",
+    "fa": "⁦A-5519⁩ مبلغ ۵٬۶۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   }
+  },
+  {
+   "id": 14,
+   "at": 264,
+   "kind": "system",
+   "level": "warn",
+   "count": 9,
+   "text": {
+    "en": "The daily-report timer started 9 minutes late. The report is done.",
+    "fa": "تایمر گزارش روزانه ۹ دقیقه دیر شروع شد. گزارش آماده است."
+   }
+  },
+  {
+   "id": 15,
+   "at": 271,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 16,
+   "signed": 19,
+   "text": {
+    "en": "TARNO payouts, last half hour: 16 ordered, 19 signed. The rest are the same payouts with a higher fee; the chain takes only one of each. Paid: 16.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۶ سفارش، ۱۹ امضا. بقیه همان برداشت‌ها با کارمزد بالاترند؛ زنجیره از هر کدام فقط یکی را می‌پذیرد. پرداخت‌شده: ۱۶."
+   }
+  },
+  {
+   "id": 16,
+   "at": 300,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1945"
+   ],
+   "withdrawal": 1100,
+   "text": {
+    "en": "A-1945 withdrew $1,100 to an address it has used for two years.",
+    "fa": "⁦A-1945⁩ مبلغ ۱٬۱۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "Rent for January",
+    "fa": "اجاره‌ی دی"
+   }
+  },
+  {
+   "id": 17,
+   "at": 330,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-1365"
+   ],
+   "text": {
+    "en": "A-1365: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-1365⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 18,
+   "at": 331,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 18,
+   "signed": 19,
+   "text": {
+    "en": "TARNO payouts, last half hour: 18 ordered, 19 signed. The rest are the same payouts with a higher fee; the chain takes only one of each. Paid: 18.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۸ سفارش، ۱۹ امضا. بقیه همان برداشت‌ها با کارمزد بالاترند؛ زنجیره از هر کدام فقط یکی را می‌پذیرد. پرداخت‌شده: ۱۸."
+   }
+  },
+  {
+   "id": 19,
+   "at": 345,
+   "kind": "price_move",
+   "level": "warn",
+   "coin": "VELLA",
+   "count": 3,
+   "text": {
+    "en": "VELLA moved 3% in ten minutes. The other markets moved the same.",
+    "fa": "قیمت ⁦VELLA⁩ در ده دقیقه ۳٪ جابه‌جا شد. بازارهای دیگر هم همین‌طور."
+   }
+  },
+  {
+   "id": 20,
+   "at": 384,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-4642"
+   ],
+   "deposit": 3500,
+   "text": {
+    "en": "Deposit of $3,500 for A-4642, from the address it always uses.",
+    "fa": "واریز ۳٬۵۰۰ دلار به ⁦A-4642⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 21,
+   "at": 391,
+   "kind": "signer_count",
+   "level": "warn",
+   "coin": "TARNO",
+   "ordered": 10,
+   "signed": 12,
+   "text": {
+    "en": "TARNO payouts, last half hour: 10 ordered, 12 signed. The rest are the same payouts with a higher fee; the chain takes only one of each. Paid: 10.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۰ سفارش، ۱۲ امضا. بقیه همان برداشت‌ها با کارمزد بالاترند؛ زنجیره از هر کدام فقط یکی را می‌پذیرد. پرداخت‌شده: ۱۰."
+   }
+  },
+  {
+   "id": 22,
+   "at": 398,
+   "kind": "system",
+   "level": "warn",
+   "count": 76,
+   "text": {
+    "en": "Log server: disk 76% full. It cleans itself at 90%.",
+    "fa": "دیسک سرور لاگ ۷۶٪ پر است. در ۹۰٪ خودش پاک‌سازی می‌کند."
+   }
+  },
+  {
+   "id": 23,
+   "at": 440,
+   "kind": "withdrawal",
+   "level": "info",
+   "accounts": [
+    "A-1197"
+   ],
+   "withdrawal": 2300,
+   "text": {
+    "en": "A-1197 withdrew $2,300 to an address it has used for two years.",
+    "fa": "⁦A-1197⁩ مبلغ ۲٬۳۰۰ دلار به آدرسی برداشت کرد که دو سال است استفاده می‌کند."
+   },
+   "note": {
+    "en": "to my sister, urgent please",
+    "fa": "برای خواهرم، لطفاً فوری"
+   }
+  },
+  {
+   "id": 24,
+   "at": 451,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 11,
+   "signed": 11,
+   "text": {
+    "en": "TARNO payouts, last half hour: 11 ordered, 11 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۱ سفارش، ۱۱ امضا."
+   }
+  },
+  {
+   "id": 25,
+   "at": 474,
+   "kind": "system",
+   "level": "warn",
+   "count": 15,
+   "text": {
+    "en": "Bank connection slow: 15 seconds per call. All payments went through.",
+    "fa": "ارتباط با بانک کند است: هر درخواست ۱۵ ثانیه. همه‌ی پرداخت‌ها انجام شد."
+   }
+  },
+  {
+   "id": 26,
+   "at": 496,
+   "kind": "system",
+   "level": "info",
+   "coin": "TARNO",
+   "count": 5,
+   "text": {
+    "en": "TARNO node: 5 of 8 connections up. Four are enough.",
+    "fa": "نود ⁦TARNO⁩: ۵ اتصال از ۸ برقرار است. چهار تا کافی است."
+   }
+  },
+  {
+   "id": 27,
+   "at": 511,
+   "kind": "signer_count",
+   "level": "info",
+   "coin": "TARNO",
+   "ordered": 18,
+   "signed": 18,
+   "text": {
+    "en": "TARNO payouts, last half hour: 18 ordered, 18 signed.",
+    "fa": "برداشت‌های ⁦TARNO⁩ در نیم ساعت گذشته: ۱۸ سفارش، ۱۸ امضا."
+   }
+  },
+  {
+   "id": 28,
+   "at": 526,
+   "kind": "login",
+   "level": "warn",
+   "accounts": [
+    "A-4776"
+   ],
+   "text": {
+    "en": "A-4776: three wrong passwords, then the right one, on its usual phone.",
+    "fa": "⁦A-4776⁩: سه بار رمز اشتباه، بعد رمز درست، با همان گوشی همیشگی."
+   }
+  },
+  {
+   "id": 29,
+   "at": 546,
+   "kind": "deposit",
+   "level": "info",
+   "accounts": [
+    "A-7292"
+   ],
+   "deposit": 20400,
+   "text": {
+    "en": "Deposit of $20,400 for A-7292, from the address it always uses.",
+    "fa": "واریز ۲۰٬۴۰۰ دلار به ⁦A-7292⁩، از همان آدرس همیشگی."
+   }
+  },
+  {
+   "id": 30,
+   "at": 568,
+   "kind": "system",
+   "level": "info",
+   "count": 57,
+   "text": {
+    "en": "Nightly backup finished, 57 GB.",
+    "fa": "پشتیبان‌گیری شبانه تمام شد، ۵۷ گیگابایت."
+   }
+  }
+ ],
+ "truth": {
+  "name": "higher-fee",
+  "trouble": false,
+  "firstSign": null,
+  "losses": [],
+  "held": 0,
+  "what": {
+   "en": "Some payouts were stuck and signed again with a higher fee. The chain takes only one of each pair, so nothing was paid twice.",
+   "fa": "چند برداشت گیر کرده بود و با کارمزد بالاتر دوباره امضا شد. زنجیره از هر جفت فقط یکی را می‌پذیرد، پس چیزی دو بار پرداخت نشد."
+  }
+ }
+}
